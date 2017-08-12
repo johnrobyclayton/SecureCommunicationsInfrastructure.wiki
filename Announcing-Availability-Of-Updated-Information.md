@@ -1,0 +1,1 @@
+Each [[BBS]] may announce the availability of updated information. This may be directly to consumers of the information supplied by the [[BBS]] or it may be through a [[BBS]] that collect and distribute information on [[BBS]] updates. 

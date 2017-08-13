@@ -1,6 +1,6 @@
-An [[Information List Provider]] is a [[Secure Communicator]] that collects information on a subject from other [[Secure Communicator]]s or other sources and makes the collated whole available to other [[Secure Communicator]]s.
+A [[Curated Information List]] is a curated list of information collected from other [[Secure Communicator]]s or other sources and made available to other [[Secure Communicator]]s.
 
-Some necessary [[Information List Provider]] subjects are:
+Some necessary [[Curated Information List]] subjects are:
 
 [[Storage Server List]]s. This supplies information on available [[Storage Server]]s.
 

@@ -1,0 +1,3 @@
+Registering to become an [[Information Source]] to the [[Curated Information List]]. 
+
+A [[Secure Communicator]] that wants to provide information to a [[Curated Information List]] will first need to establish an agreement with the [[Curated Information List Administrator]] for their information to be collated and redistributed to other [[Secure Communicator]]s. A [[Public Encryption Key]] and a [[Storage Server Read List]] is made publicly available. A [[Secure Communicator]] that wants to establish an information source arrangement with a [[Curated Information List]] would [[Encrypt]] a message using the supplied [[Public Encryption Key]] and post it to one of the [[Storage Server]]s in the supplied [[Storage Server Read List]]. 

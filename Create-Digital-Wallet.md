@@ -1,7 +1,7 @@
-Create a digital currency wallet.
+Create a [[Digital wallet]].
 
 The methods to create digital currency wallets will be determined by the digital currency itself.
 
-Create and address for this wallet to receive finds.
+Create and address for this [[Digital Wallet]] to receive finds.
 
 

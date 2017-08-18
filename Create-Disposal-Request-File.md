@@ -14,4 +14,4 @@ Using a variety of [[Hash Generation Method]]s on the file that is to be dispose
 
 The [[Storage Server]] can identify the files it stores and serves by the [[Hash File]]s that can be generated from the using a variety of [[Hash Generation Method]]s.
 
-The [[Signature File]] and the [[Hash File]]s that are identified by their [[Hash Generation Method]]s form a disposal record. A number of these records are a [[Disposal Instruction File]].
+The [[Signature File]] and the [[Hash File]]s that are identified by their [[Hash Generation Method]]s form a disposal record. A number of these records are a [[Disposal Request File]].

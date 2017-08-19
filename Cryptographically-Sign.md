@@ -1,8 +1,8 @@
 To sign a file:
 
-# Get a [[Hash File]] of the file.
-# [[Encrypt]] the [[Hash File]] using the [[Signature Generation Key]].
-# Distribute the [[Encrypt]]ed [[Hash File]] as a [[Signature File]]
+1.  Get a [[Hash File]] of the file.
+2.  [[Encrypt]] the [[Hash File]] using the [[Signature Generation Key]].
+3.  Distribute the [[Encrypt]]ed [[Hash File]] as a [[Signature File]]
 
 The [[Encrypt]]ed  [[Hash File]] contains the [[Cryptographic Signature]],
 

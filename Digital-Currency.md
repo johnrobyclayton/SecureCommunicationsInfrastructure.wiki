@@ -1,0 +1,3 @@
+From https://en.wikipedia.org/wiki/Digital_currency:
+
+Digital currency or digital money or electronic money is distinct from physical (such as banknotes and coins). It exhibits properties similar to physical currencies, but allows for instantaneous transactions and borderless transfer-of-ownership. Examples include virtual currencies and cryptocurrencies. Like traditional money, these currencies may be used to buy physical goods and services, but may also be restricted to certain communities such as for use inside an on-line game or social network.

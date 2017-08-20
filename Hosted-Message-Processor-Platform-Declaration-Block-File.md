@@ -2,9 +2,9 @@ Describes the [[Hosted Message Processor Platform]], the [[Rental Information Bl
 
 This is created by the [[Message Processor Platform Host]] and is posted to a [[Curated Information List]].
 
-This [[Curated Information List]] provides [[Hosted Message Processor List]]s.
+This [[Curated Information List]] provides [[Hosted Message Processor Platform List]]s.
 
-[[Message Processor OS Creator]] use the [[Hosted Message Processor List]]s so that they know what [[Hosted Message Processor Platform]]s they can create [[Message Processor OS]]es for.
+[[Message Processor OS Creator]] use the [[Hosted Message Processor Platform List]]s so that they know what [[Hosted Message Processor Platform]]s they can create [[Message Processor OS]]es for.
 
 It contains a [[Message Processor Platform Specification File]] so the [[Message Processor OS Creator]] knows what type of platform they are programming for.
 

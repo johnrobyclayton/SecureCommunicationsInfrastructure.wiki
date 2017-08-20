@@ -1,0 +1,1 @@
+A [[Hash File]] is the result of a [[Hash Generation Method]] being applied to a file.

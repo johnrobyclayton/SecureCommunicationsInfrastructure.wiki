@@ -1,0 +1,1 @@
+This Key is created by the [[Message Processor Platform Host]] and is included in th [[Hosted Message Processor Platform Declaration Block File]].

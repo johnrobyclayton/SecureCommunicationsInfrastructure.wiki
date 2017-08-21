@@ -1,0 +1,3 @@
+This provides Languages, Libraries, Reference Implementations, Emulators, Debuggers, Compilers,Documentation and everything else needed to develop [[Message Processor OS]]es for a specific type of [[Message Processor Platform]]. It is created by the [[Message Processor Platform Manufacturer]].
+
+This is given to [[Integrated Message Processor OS And Client Development Kit Creator]]s for inclusion and integration into [[Integrated Message Processor OS And Client Development Kit]]s.

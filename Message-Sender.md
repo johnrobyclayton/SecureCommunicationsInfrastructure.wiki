@@ -1,0 +1,1 @@
+Any [[Secure Communicator]] that is the origin of a message.

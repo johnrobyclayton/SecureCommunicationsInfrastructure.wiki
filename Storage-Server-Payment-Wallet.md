@@ -1,0 +1,1 @@
+[[Digital Wallet]] containing value for a [[Storage Server]] to take as payment for services provided.

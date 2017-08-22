@@ -1,0 +1,1 @@
+This file is received from a [[Storage Server List]] [[BBS]]. It contains details on [[Storage Server]]s that [[Secure Communicator]]s can use for sending messages through.

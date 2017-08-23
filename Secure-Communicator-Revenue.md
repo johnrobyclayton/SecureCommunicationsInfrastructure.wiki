@@ -1,1 +1,1 @@
-[[Secure Communicator]]s can provide information to [[BBS]]es as [[Information Source]] that have a [[BBS Information Source Registration]] and can be paid for the information. The [[BBS]] would pay the [[Secure Communicator]] with a [[Payment Wallet]].
+[[Secure Communicator]]s can provide information to [[Curated Information List]]es as [[Information Source]] that have a [[Curated Information List Information Source Registration]] and can be paid for the information. The [[Curated Information List]] would pay the [[Secure Communicator]] with a [[Payment Wallet]].

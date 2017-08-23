@@ -2,9 +2,9 @@ A [[Message Processor OS Creator]] needs [[Message Processor OS Carrier]]s to ta
 
 [[Encrypted Message Processor OS Component File]]s come in pairs.
 
-[[Encrypted Message Processor OS Component File]]s are posted by [[Message Processor OS Creator]] to [[BBS]]es that collect and distribute them. 
+[[Encrypted Message Processor OS Component File]]s are posted by [[Message Processor OS Creator]] to [[Curated Information List]]es that collect and distribute them. 
 
-A [[Message Processor OS Creator]] would post one of each pair to different [[BBS]]es using communication links that could not be connected with each other.
+A [[Message Processor OS Creator]] would post one of each pair to different [[Curated Information List]]es using communication links that could not be connected with each other.
 
 They are [[Encrypt]]ed using an [[Encryption Key]] from the  [[Message Processor Platform Host]]
 

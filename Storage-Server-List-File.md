@@ -1,1 +1,1 @@
-This file is received from a [[Storage Server List]] [[BBS]]. It contains details on [[Storage Server]]s that [[Secure Communicator]]s can use for sending messages through.
+This file is received from a [[Curated Information List]] that provides a [[Storage Server List]]. It contains details on [[Storage Server]]s that [[Secure Communicator]]s can use for sending messages through.

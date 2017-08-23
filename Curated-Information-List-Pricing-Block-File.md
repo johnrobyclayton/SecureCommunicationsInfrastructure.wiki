@@ -20,7 +20,7 @@ Charges that are paid for or made by the [[Curated Information List]] for each p
 
 [[Accepted Digital Currency List File]]
 
-The list of currencies that can be used to pay for or be paid by the [[BBS]] for information received by or sent to the [[Curated Information List]].
+The list of currencies that can be used to pay for or be paid by the [[Curated Information List]] for information received by or sent to the [[Curated Information List]].
 
 [[Accepted Exchange Rate Indicators List File]]
 

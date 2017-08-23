@@ -13,6 +13,6 @@ A [[Secure Communicator]] with programming skills can become a [[Message Process
 * Create a [[Message Processor OS Candidate Block File]] using the [[Message Processor OS File]] and the [[Message Processor OS Signature File]].
 * Create two [[Decrypted Message Processor OS Component File]]s by getting a [[Random Data Block]] the same size as the [[Message Processor OS Candidate Block File]] and the XOR of the [[Random Data Block]] and the [[Message Processor OS Candidate Block File]]. The [[Random Data Block]] is on and the XOR product is the other.
 * Create the [[Encrypted Message Processor OS Component File]]s by [[Encrypt]]ing the [[Decrypted Message Processor OS Component File]]s using the  [[Encryption Key]] and [[Encryption Method]] contained within the [[Encryption Key File]] contained within the [[Hosted Message Processor Platform Declaration Block File]].
-* Post the [[Encrypted Message Processor OS Component File]]s to the [[BBS]]es that collect and distribute [[Encrypted Message Processor OS Component File]].
+* Post the [[Encrypted Message Processor OS Component File]]s to the [[Curated Information List]]es that collect and distribute [[Encrypted Message Processor OS Component File]].
 * Pay appropriate rent for any successfully deployed [[Message Processor OS]]es.
 

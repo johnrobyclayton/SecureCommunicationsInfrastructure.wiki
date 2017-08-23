@@ -1,4 +1,4 @@
-The [[Secure Communication Infrastructure]] provides anonymity for [[Secure Communicator]]s, [[BBS Administrator]]s and [[Message Processor OS Creator]]s.
+The [[Secure Communication Infrastructure]] provides anonymity for [[Secure Communicator]]s, [[Curated Information List Administrator]]s and [[Message Processor OS Creator]]s.
 
 [[Message Processor Platform Host]]s can be anonymous to the [[Message Processor OS Creator]]s whose [[Message Processor OS]]es are installed on their [[Hosted Message Processor Platform]]s.
 

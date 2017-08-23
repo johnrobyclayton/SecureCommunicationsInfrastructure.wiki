@@ -6,7 +6,7 @@
 
 [[Message Processor OS Creator]]s are anonymous to [[Secure Communicator]]s
 
-[[Message Processor OS Creator]]s are anonymous to [[BBS Administrator]]s
+[[Message Processor OS Creator]]s are anonymous to [[Curated Information List Administrator]]s
 
 [[Secure Communicator]]s are anonymous to [[Message Processor OS Carrier]]s
 
@@ -23,19 +23,19 @@ Anyone who uploads or downloads information to a [[Storage Server]] can do so th
 
 Knowing who you can trust and rely upon is obviously very difficult in such an environment.
 
-The answer to this is a reputation [[BBS]].
+The answer to this is a reputation [[Curated Information List]].
 
 As [[Secure Communicator]]s can only be identified by the [[Encryption Key]]s and [[Decryption Key]]s they distribute to others for the sake of secure communications, all reputation must be linked to these keys. This would be true of [[Signature Generation Key]]s and [[Signature Verification Key]]s as well.
 
-[[Reputation List]]s serve a similar function to [[Certificate Authorities]] in [Public Key Infrastructure]]. The difference is that [[Reputation List]]s must work in an environment where all entities are anonymous.
+[[Reputation List]]s serve a similar function to Certificate Authorities in [Public Key Infrastructure]]. The difference is that [[Reputation List]]s must work in an environment where all entities are anonymous.
 
 A [[Connections Performance List]] is in fact a special type of [[Reputation List]].
 
 [[Message Processor]]s are identified by the [[Encryption Key]]s used to create messages that they will pick up from [[Storage Server]]s.
 
-[[Exchange Rates List]]s can also be identified by the [[Encryption Key]]s and [[Decryption Key]]s used to communicate with them. They can acquire and maintain reputations for providing timely and reliable updates to the exchange rate information that they provide.
+[[Digital Currency Exchange Rates List]]s can also be identified by the [[Encryption Key]]s and [[Decryption Key]]s used to communicate with them. They can acquire and maintain reputations for providing timely and reliable updates to the exchange rate information that they provide.
 
-A [[BBS]] is only as good as the information it provides. All of them will be dependent on maintaining a good reputation.
+A [[Curated Information List]] is only as good as the information it provides. All of them will be dependent on maintaining a good reputation.
 
 A [[Reputation List]] is also only as good as the information it provides. 
 

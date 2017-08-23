@@ -2,7 +2,7 @@ A [[Secure Communicator]] with programming skills can become a [[Message Process
 
 * [[Start Out As A New Secure Communicator]]
 * Get a [[Curated Information List Information User Registration]] for [[Hosted Message Processor Platform List]]s
-* Get a [[Curated Information List Information Source Registration]] for a [[BBS]] that collects and distributes [[Encrypted Message Processor OS Component File]]s.
+* Get a [[Curated Information List Information Source Registration]] for a [[Curated Information List]] that collects and distributes [[Encrypted Message Processor OS Component File]]s.
 * Get an [[Integrated Message Processor OS And Client Development Kit]]
 * Download a [[Hosted Message Processor Platform Declaration Block File]] from a [[Hosted Message Processor Platform List]].
 * Investigate the [[Message Processor Platform Specification File]] contained within the  [[Hosted Message Processor Platform Declaration Block File]].

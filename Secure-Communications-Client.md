@@ -15,7 +15,7 @@ It must be able to generate its own [[Encryption/Decryption Key Pair]]s and [[Cr
 
 It must be able to [[Encrypt]], [[Decrypt]], [[Cryptographically Sign]] and [[Cryptographically Verify]] using available methods and keys.
 
-It must be able to get information from [[BBS]]s on available [[Storage Server]]s, [[Message Processor]]s, [[Curated Information List]]es, along with their products, pricing and policies needed to utilize the services provided.
+It must be able to get information from [[Curated Information List]]s on available [[Storage Server]]s, [[Message Processor]]s, [[Curated Information List]]es, along with their products, pricing and policies needed to utilize the services provided.
 
 Using these functions it must be able to:
 

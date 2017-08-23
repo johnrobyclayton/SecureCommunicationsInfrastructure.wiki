@@ -2,7 +2,7 @@ This is one of the simpler jobs to start doing in the [[Secure Communication Inf
 
 * [[Start Out As A New Secure Communicator]]
 * Get a [[Message Processor OS Image Store]]
-* Get a [[BBS Information User Registration]] with a [[Curated Information List]] that stores and supplies [[Encrypted Message Processor OS Component File]]s
+* Get a [[Curated Information List Information User Registration]] with a [[Curated Information List]] that stores and supplies [[Encrypted Message Processor OS Component File]]s
 * Download [[Encrypted Message Processor OS Component File]]s from the [[Curated Information List]] onto the [[Message Processor OS Image Store]]
 * Create a [[Message Processor OS Carrier Payment Instruction File By Message Processor OS Carrier]] and load it on the [[Message Processor OS Image Store]]
 * Goto a  [[Message Processor Platform Host]]

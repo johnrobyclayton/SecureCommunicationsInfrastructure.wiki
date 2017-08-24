@@ -27,7 +27,7 @@ Serve [[Data Header Block File]]s and [[Data Body Block File]]s to [[Encrypted F
 
 Manage [[Storage Server Upload Account]] and [[Storage Server Download Account]] Registration and renewal.
 
-Store and manage the [[Decryption Key]]s and [[Encryption Key]]s needed to implement [[Storage Server Product Prioritization]], [[Storage Server Market Segmentation]] and to communicate with [[BBS]]es, [[Storage Server Upload Account]] and [[Storage Server Download Account]] holders.
+Store and manage the [[Decryption Key]]s and [[Encryption Key]]s needed to implement [[Storage Server Product Prioritization]], [[Storage Server Market Segmentation]] and to communicate with [[Curated Information List]]es, [[Storage Server Upload Account]] and [[Storage Server Download Account]] holders.
 
 Manage communication with [[Curated Information List Administrator]]s to ensure that appropriate information is made available concerning [[Storage Server Policies]], [[Storage Server Product]]s and [[Storage Server Charge]]s.
 

@@ -2,7 +2,7 @@ In most cases a [[Message Processor]] or [[Secure Communicator]] will only read 
 
 This is due to a number of factors.
 
-There is an upper limit to the number of [[Storage Server]]s that a [[Message Processor]] or can practically scan for new [[Data Header Block File]]s.
+There is an upper limit to the number of [[Storage Server]]s that a [[Message Processor]] or a [[Secure Communicator]] can practically scan for new [[Data Header Block File]]s.
 
 There will be new [[Storage Server]]s coming into existence as potential [[Storage Server Maintainer]]s see that there is opportunity for profit in creating new [[Storage Server]]s. 
 

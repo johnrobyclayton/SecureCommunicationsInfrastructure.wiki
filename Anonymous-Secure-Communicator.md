@@ -8,7 +8,7 @@ For a [[Secure Communicator]] to receive a message:
 4. That matches a [[Decryption Key]] and [[Decryption Method]] 
 5. That the [[Secure Communicator]] is using.
 6. The [[Secure Communicator]] would download all[[Data Header Block File]]s.
-7. The [[Secure Communicator]] would then download any [[Data Body Block File]]s that are associated with any [[Data Header Block Files]] they were able to [[Decrypt]].
+7. The [[Secure Communicator]] would then download any [[Data Body Block File]]s that are associated with any [[Data Header Block File]] they were able to [[Decrypt]].
 
 The [[Secure Communicator]] can download a random selection of [[Data Body Block File]]s to obfuscate which files are intended for them and which are not or even if any files were for them.
 
@@ -37,9 +37,9 @@ The [[Message Processor]] is treated as a destination [[Secure Communicator]]
 
 The [[Encrypted Storage Server Upload File]] is encapsulated in a message to a [[Message Processor]] with instructions to upload the [[Encrypted Storage Server Upload File]] to the appropriate [[Storage Server]].
 
-A chain of [[Storage Servers]] and [[Message Processor]]s can then be used to pass on a message.
+A chain of [[Storage Server]] and [[Message Processor]]s can then be used to pass on a message.
 
-This would make it extremely difficult for the link between sender and receiver of a missage to be determined.
+This would make it extremely difficult for the link between sender and receiver of a message to be determined.
 
 
 For a  [[Secure Communicator]] to invite contact from other [[Secure Communicator]]s:
@@ -50,7 +50,7 @@ For a  [[Secure Communicator]] to invite contact from other [[Secure Communicato
 4. Generate a [[Encryption/Decryption Key Pair]].
 5. Store the [[Decryption Key]] and [[Decryption Method]] in the [[Secure Communications Client]]
 6. Publish the [[Encryption Key]], [[Encryption Method]] and [[Storage Server Target List]] on a [[BBS]] that provides contact information of [[Secure Communicator]]s with a particular interest.
-7. An alternative is to include an interest and publish the contact details on a [[BBS]] that provides contact details of [[Secure Communicator]]s that have been organized by interest.
+7. An alternative is to include an interest and publish the contact details on a [[Curated Information List]] that provides contact details of [[Secure Communicator]]s that have been organized by interest.
 
 These contact details should only be used for introductions. Subsequent communications should use contact details that change after each message with updated contact details contained in each message.
 
@@ -61,18 +61,5 @@ These would be nested [[Data Header Block File]]s along with a sequence of [[Enc
 Using these basic processes an arbitrarily complicated and obfuscated communications pathway can be generated for each communication exchange, thus making identifying conversers for all practical intents and purposes, impossible.
 
 There are even more complicated possibilities, one of these used by [[Message Processor OS Creator]] sending [[Message Processor OS]]es to [[Hosted Message Processor Platform]]s,,which requires the most stringent security and anonymity is to send a message in two parts by using the XOR method along different paths.
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 

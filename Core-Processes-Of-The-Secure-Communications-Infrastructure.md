@@ -61,7 +61,7 @@ The newly created [[Message Processor]] would send payment to the [[Message Proc
 
 [[Message Processor]]s advertise their availability, and price list to a [[Curated Information List]]. This is a [[Message Processor List]]. The [[Message Processor List]] collects announcements from any [[Message Processor]]s and distributes it in a [[Message Processor List File]]. 
 
-[[Curated Information List]]es advertise their availability, and price list to a [[Curated Information List]]. This is a [[Curated Information List List. The [[Curated Information List List]] collects announcements from any [[Curated Information List]]s and distributes it in a [[Curated Information List List File]]. 
+[[Curated Information List]]s advertise their availability, and price list to a [[Curated Information List]]. This is a [[Curated Information List List]]. The [[Curated Information List List]] collects announcements from any [[Curated Information List]]s and distributes it in a [[Curated Information List List File]]. 
 
 The list of [[Storage Server]]s that a [[Message Processor]] regularly checks for messages is its [[Storage Server Read List]]. This list is distributed in a [[Storage Server Read List File]]. The list of [[Storage Server]]s that a [[Message Processor]] can upload to is its [[Storage Server Write List]]. This list is distributed in a [[Storage Server Write List File]]. These files would be included in the [[Message Processor List File]]. 
 

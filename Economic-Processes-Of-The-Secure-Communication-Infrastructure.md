@@ -44,7 +44,7 @@ A [[Secure Communicator]] can have [[Secure Communicator Revenue]]
 * [[Secure Communicator]]s pay [[Storage Server Maintainer]]s
 * [[Secure Communicator]]s pay [[Message Processor OS Creator]]s
 * [[Secure Communicator]]s as [[Information Source]]s pay [[Curated Information List Administrator]]s
-* [[Secure Communicator]]s as [[Information Source]]s are paid by [[BBS Administrator]]s
+* [[Secure Communicator]]s as [[Information Source]]s are paid by [[Curated Information List Administrator]]s
 * [[Curated Information List Administrator]]s are [[Secure Communicator]]s
 * [[Message Processor]]s are secure communicator]]s
 * [[Message Processor]]s pay their [[Message Processor OS Creator]]s.

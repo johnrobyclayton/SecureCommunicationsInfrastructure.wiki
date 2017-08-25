@@ -48,11 +48,11 @@ This would make it extremely difficult for the link between sender and receiver 
 For a  [[Secure Communicator]] to invite contact from other [[Secure Communicator]]s:
 
 1. Identify a collection of [[Storage Server]]s that they will check regularly for messages.
-2. Place this collection in a [[Storage Server Target List]]
+2. Place this collection in a [[Storage Server Read List]]
 3. Select an  [[Encryption Method]] and counterpart [[Decryption Method]]
 4. Generate a [[Encryption/Decryption Key Pair]].
 5. Store the [[Decryption Key]] and [[Decryption Method]] in the [[Secure Communications Client]]
-6. Publish the [[Encryption Key]], [[Encryption Method]] and [[Storage Server Target List]] on a [[Curated Information List]] that provides contact information of [[Secure Communicator]]s with a particular interest.
+6. Publish the [[Encryption Key]], [[Encryption Method]] and [[Storage Server Read List]] on a [[Curated Information List]] that provides contact information of [[Secure Communicator]]s with a particular interest.
 7. An alternative is to include an interest and publish the contact details on a [[Curated Information List]] that provides contact details of [[Secure Communicator]]s that have been organized by interest.
 
 These contact details should only be used for introductions. Subsequent communications should use contact details that change after each message with updated contact details contained in each message.

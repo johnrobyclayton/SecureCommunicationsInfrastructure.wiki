@@ -2,7 +2,7 @@ In most cases a [[Message Processor]] or [[Secure Communicator]] will only write
 
 This is due to a number of factors.
 
-There is an economic limit to the number of [[Storage Server]]s that a [[Message Processor]] or [[Secure Communicator]] can afford to maintain [[Storage Server Upload Accounts]] with.
+There is an economic limit to the number of [[Storage Server]]s that a [[Message Processor]] or [[Secure Communicator]] can afford to maintain [[Storage Server Upload Account]]s with.
 
 There will be new [[Storage Server]]s coming into existence as potential [[Storage Server Maintainer]]s see that there is opportunity for profit in creating new [[Storage Server]]s. 
 

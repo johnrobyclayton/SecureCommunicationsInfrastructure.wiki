@@ -2,4 +2,4 @@ Tor protects you by bouncing your communications around a distributed network of
 
 From https://www.torproject.org/
 
-The [[Briarpatch Secure Communication Infrastructure]] Is similar to the TOR project in a number of ways but it provides more flexibility, robustness, functionality, economic viability and hence security. The [[Briarpatch Secure Communication Infrastructure]] will work synergistically with [[TOR Network]]s.   
+The [[Secure Communication Infrastructure]] Is similar to the TOR project in a number of ways but it provides more flexibility, robustness, functionality, economic viability and hence security. The [[Secure Communication Infrastructure]] will work synergistically with [[TOR Network]]s.   

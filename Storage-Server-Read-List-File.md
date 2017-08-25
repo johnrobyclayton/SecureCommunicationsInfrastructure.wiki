@@ -1,0 +1,1 @@
+This file contains the list of [[Storage Server]]s that a [[Secure Communicator]], [[Message Processor]] or [[Curated Information List]] will regularly check and download files from.

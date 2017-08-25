@@ -32,21 +32,21 @@ A sender sends information that is received by the receiver.
 
 Different secure communication infrastructures and products have provided different mixes of the above facets.
 
-### The facets that the [[Secure Communications Infrastructure]] provides are:
+### The facets that the [[Secure Communication Infrastructure]] provides are:
 
 * A sender can be securely anonymous to the receiver.
 * A receiver can be securely anonymous to the sender.
 * A sender can be securely anonymous to a party that is not part of the communication.
 * A receiver can be securely anonymous to a party that is not part of the communication.
 
-### The facets that the [[Secure Communications Infrastructure]] is compatible with are:
+### The facets that the [[Secure Communication Infrastructure]] is compatible with are:
 
 * A sender can be securely identified by the receiver.
 * A receiver can be securely identified by the sender.
 * A sender can securely verify that the information sent is the same as the information received.
 * A receiver can securely verify that the information received is the same as the information sent.
 
-### The [[Secure Communications Infrastructure]] partially provides:
+### The [[Secure Communication Infrastructure]] partially provides:
 
 * A sender can securely verify when the information has been received by the receiver.
 

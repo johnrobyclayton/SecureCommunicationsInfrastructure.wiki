@@ -36,4 +36,4 @@ Some physical force is irresistible. Anything that is capable of destroying our 
 
 One physical force that cannot be denied is time. People die, businesses close down, technologies change. How can a secure communications infrastructure survive such changes to its very fabric?
 
-!! The [[Briarpatch Secure Communication Infrastructure]] is heavily resistant to any threats that are less than the destruction of our technological civilization.
+!! The [[Secure Communication Infrastructure]] is heavily resistant to any threats that are less than the destruction of our technological civilization.

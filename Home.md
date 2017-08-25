@@ -1,1 +1,1 @@
-Welcome to the SecureCommunicationsInfrastructure wiki!
+Welcome to the [[Secure Communications Infrastructure]] wiki!

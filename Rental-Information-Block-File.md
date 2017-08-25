@@ -15,7 +15,7 @@ Accepted [[Exchange Rate Indicators File]]
 
 Accepted sources of information concerning the relative values of currencies 
 
-Rental information update [[Storage Server Target List]]
+Rental information update [[Storage Server Write List]]
 
 Where to look for updated rental information.
 

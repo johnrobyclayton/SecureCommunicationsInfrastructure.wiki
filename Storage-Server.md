@@ -1,4 +1,4 @@
-A [[Storage Server]] is one of the central components of the [[Briarpatch Secure Communication Infrastructure]].
+A [[Storage Server]] is one of the central components of the [[Secure Communication Infrastructure]].
 
 A [[Storage Server]] acts as a dead drop for encrypted packets. [[Encrypt]]ed packets in the form of [[Data Header Block File]]s and [[Data Body Block File]]s are uploaded by [[Encrypted File Uploader]]s, stored on the [[Storage Server]]s and wait to be downloaded by [[Encrypted File Downloader]]s. 
 

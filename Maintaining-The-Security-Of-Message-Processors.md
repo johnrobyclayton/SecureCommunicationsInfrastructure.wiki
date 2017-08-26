@@ -36,7 +36,7 @@ The information collected from the [[Evaluation Of Hosted Message Processor Plat
 
 [[Evaluation Of Message Processor Image Store Device]] describes what can be done to investigate a [[Message Processor OS Image Store]] as a device.  
 
-The information collected from the [[Evaluation Of Message Processor Image Store Device]] will contribute to the [[Message Processor OS Image Store]]. 
+The information collected from the [[Evaluation Of Message Processor Image Store Device]] will contribute to the [[Reputation Of Message Processor OS Image Store]]. 
 
 [[Evaluation Of Message Processor Image Store Usage]] describes what can be done to investigate a [[Message Processor OS Image Store]] as it is being used by a [[Message Processor OS Carrier]].  
 

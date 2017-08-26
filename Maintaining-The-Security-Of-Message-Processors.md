@@ -14,13 +14,13 @@ The [[Message Processor Platform Host]]'s installation may be compromised withou
 
 A [[Message Processor Platform]] can become so prevalent that it becomes a target for increased efforts to exploit vulnerabilities.
 
-A [[Message Processor Image Store]] can be used to compromise a [[Hosted Message Processor Platform]] without the knowledge of the [[Message Processor OS Carrier]]
+A [[Message Processor OS Image Store]] can be used to compromise a [[Hosted Message Processor Platform]] without the knowledge of the [[Message Processor OS Carrier]]
 
-A [[Message Processor Image Store]] can be used to compromise a [[Hosted Message Processor Platform]] without the knowledge of the [[Message Processor OS Carrier]].
+A [[Message Processor OS Image Store]] can be used to compromise a [[Hosted Message Processor Platform]] without the knowledge of the [[Message Processor OS Carrier]].
  
-A [[Message Processor Image Store]] can be used to compromise a [[Hosted Message Processor Platform]] with the knowledge of the [[Message Processor OS Carrier]] but not their willing co-operation.
+A [[Message Processor OS Image Store]] can be used to compromise a [[Hosted Message Processor Platform]] with the knowledge of the [[Message Processor OS Carrier]] but not their willing co-operation.
 
-A [[Message Processor Image Store]] can be used to compromise a [[Hosted Message Processor Platform]] with the knowledge of the [[Message Processor OS Carrier]] and their willing co-operation.
+A [[Message Processor OS Image Store]] can be used to compromise a [[Hosted Message Processor Platform]] with the knowledge of the [[Message Processor OS Carrier]] and their willing co-operation.
 
 ### To defend against such behaviors a range of strategies may be employed.
 
@@ -32,7 +32,7 @@ A [[Message Processor Image Store]] can be used to compromise a [[Hosted Message
 
 [[Evaluation Of Message Processor OS Carrier]] describes what can be done to investigate a [[Message Processor OS Carrier]]
 
-[[Evaluation Of Message Processor Image Store]] describes what can be done to investigate a [[Message Processor Image Store]]  
+[[Evaluation Of Message Processor Image Store]] describes what can be done to investigate a [[Message Processor OS Image Store]]  
 
 [[Evaluation Of Message Processor OS Carrier]] describes what can be done to investigate a [[Message Processor OS Carrier]]
 

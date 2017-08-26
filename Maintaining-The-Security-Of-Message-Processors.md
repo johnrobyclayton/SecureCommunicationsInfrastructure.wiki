@@ -26,14 +26,21 @@ A [[Message Processor OS Image Store]] can be used to compromise a [[Hosted Mess
 
 [[Evaluation Of Manufactured Message Processor Platform]] describes what can be done to investigate a [[Message Processor Platform]] produced by a [[Message Processor Platform Manufacturer]].
 
+The information collected from the [[Evaluation Of Manufactured Message Processor Platform]] will contribute to the [[Reputation Of Manufactured Message Processor Platform]]. 
+
 [[Evaluation Of Hosted Message Processor Platform]] describes what can be done to investigate a [[Hosted Message Processor Platform]] that is hosted by a [[Message Processor Platform Host]].
 
 [[Evaluation Of Message Processor Platform Host]] describes what can be done to investigate a [[Message Processor Platform Host]].
 
+The information collected from the [[Evaluation Of Hosted Message Processor Platform]] and the [[Evaluation Of Message Processor Platform Host]] will both contribute to the [[Reputation Of Message Processor Platform Host]]. 
+
+[[Evaluation Of Message Processor Image Store Device]] describes what can be done to investigate a [[Message Processor OS Image Store]] as a device.  
+
+The information collected from the [[Evaluation Of Message Processor Image Store Device]] will contribute to the [[Message Processor OS Image Store]]. 
+
+[[Evaluation Of Message Processor Image Store Usage]] describes what can be done to investigate a [[Message Processor OS Image Store]] as it is being used by a [[Message Processor OS Carrier]].  
+
 [[Evaluation Of Message Processor OS Carrier]] describes what can be done to investigate a [[Message Processor OS Carrier]]
 
-[[Evaluation Of Message Processor Image Store]] describes what can be done to investigate a [[Message Processor OS Image Store]]  
-
-[[Evaluation Of Message Processor OS Carrier]] describes what can be done to investigate a [[Message Processor OS Carrier]]
-
+The information collected from the [[Evaluation Of Message Processor Image Store Usage]] and the [[Evaluation Of Message Processor OS Carrier]] will both contribute to the [[Reputation Of Message Processor OS Carrier]]. 
 

@@ -34,7 +34,7 @@ The information that a [[Storage Server]] can log concerning the origin of an [[
 * [[Storage Server Point of Presence]]
 * [[Storage Server Upload Account]]
 * [[Payment Wallet]] used to pay for the storage and serving of the message.
-* [[Decryption Key]] and [[Decryption Method]] that successfully [[Decrypt]]ed the [[Encrypted Storage Server Upload File]]. This tells the [[Storage Server Administrator]] the [[Encryption Key]] and [[Encryption Method]] that was used to [[Encrypt]] the [[Encrypted Storage Server Upload File]]. This can tell the [[Storage Server Administrator]] which [[Storage Server Product]] is being used and which segment of the [[Storage Server Market Segmentation]] is using it. 
+* [[Decryption Key]] and [[Decryption Method]] that successfully [[Decrypt]]ed the [[Encrypted Storage Server Upload File]]. This tells the [[Storage Server Maintainer]] the [[Encryption Key]] and [[Encryption Method]] that was used to [[Encrypt]] the [[Encrypted Storage Server Upload File]]. This can tell the [[Storage Server Maintainer]] which [[Storage Server Product]] is being used and which segment of the [[Storage Server Market Segmentation]] is using it. 
 
 The information that a [[Storage Server]] can log concerning the destination of an [[Encrypted Storage Server Upload File]] includes, for each download of a [[Data Header Block File]] or [[Data Body Block File]]:
 * [[Destination Network Address]]

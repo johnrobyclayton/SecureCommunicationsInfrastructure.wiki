@@ -28,22 +28,20 @@ For a [[Secure Communicator]] to send a message:
 11. The [[Block File]] would be [[Encrypt]]ed with the [[Encryption Key]] and [[Encryption Method]] of the [[Storage Server]] on the destination [[Secure Communicator]]'s [[Storage Server Read List]] to produce an [[Encrypted Storage Server Upload File]].
 12. This  [[Encrypted Storage Server Upload File]] would then be uploaded to the [[Storage Server]] that was selected.
 
-The [[Storage Server Maintainer]] could identify which network address this message came from and any network addresses that subsequently download the [[Data Header Block File]] or [[Data Body Block File]]s that were contained within. 
+The information that a [[Storage Server]] can log concerning the origin of an [[Encrypted Storage Server Upload File]] includes:
 
-This is a vulnerability. 
+* [[Origin Network Address]]
+* [[Storage Server Point of Presence]]
+* [[Storage Server Upload Account]]
+* [[Payment Wallet]] used to pay for the storage and serving of the message.
+* [[Decryption Key]] and [[Decryption Method]] that successfully [[Decrypt]]ed the [[Encrypted Storage Server Upload File]]. This tells the [[Storage Server Administrator]] the [[Encryption Key]] and [[Encryption Method]] that was used to [[Encrypt]] the [[Encrypted Storage Server Upload File]]. This can tell the [[Storage Server Administrator]] which [[Storage Server Product]] is being used and which segment of the [[Storage Server Market Segmentation]] is using it. 
 
-This vulnerability can be reduced by routing the message through a [[Message Processor]]. 
+The information that a [[Storage Server]] can log concerning the destination of an [[Encrypted Storage Server Upload File]] includes, for each download of a [[Data Header Block File]] or [[Data Body Block File]]:
+* [[Destination Network Address]]
+* [[Storage Server Point Of Presence]]
+* [[Storage Server Download Account]]
 
-Select a [[Message Processor]] that has a [[Storage Server Write List]] that includes the [[Storage Server]] that is in the destination [[Secure Communicator]]'s [[Storage Server Read List]] 
-
-The [[Message Processor]] is treated as a destination [[Secure Communicator]]
-
-The [[Encrypted Storage Server Upload File]] is encapsulated in a message to a [[Message Processor]] with instructions to upload the [[Encrypted Storage Server Upload File]] to the appropriate [[Storage Server]].
-
-A chain of [[Storage Server]] and [[Message Processor]]s can then be used to pass on a message.
-
-This would make it extremely difficult for the link between sender and receiver of a message to be determined.
-
+This introduces a number of vulnerabilities that need to be addressed through [[Securing Interactions With A Storage Server]].
 
 For a  [[Secure Communicator]] to invite contact from other [[Secure Communicator]]s:
 

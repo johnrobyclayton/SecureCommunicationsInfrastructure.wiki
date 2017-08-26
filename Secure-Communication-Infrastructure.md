@@ -28,3 +28,14 @@ The [[Behavior Optimizing Processes Of The Secure Communication Infrastructure]]
 The [[Compliance Processes Of The Secure Communication Infrastructure]] describes how the various entities can comply with all legal requirements without negatively affecting the effectiveness of the infrastructure.
 
 
+Other projects
+[[ZeroNet]]
+[[MaidSafe]]
+[[Project Maelstorm]]
+[[TOR Network]]
+[[Meganet]]
+[[Storj]]
+[[Bitmessage]]
+[[Namecoin]]
+[[IPFS]]
+[[Solid]]

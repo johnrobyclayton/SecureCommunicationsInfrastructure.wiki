@@ -6,4 +6,4 @@ Namecoin allows cryptographic keys to be attached to information. This allows [[
 
 This would allow [[Secure Communicator]]s a mechanism to reliably provide information linked to themselves.
 
-
+[[Namecoin]] can be used as a [[Digital Currency]] by the providers of services within the [[Secure Communications Infrastructure]]. 

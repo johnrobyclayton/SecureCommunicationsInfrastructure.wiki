@@ -31,9 +31,7 @@ The [[Compliance Processes Of The Secure Communication Infrastructure]] describe
 Other projects
 * [[ZeroNet]]
 * [[MaidSafe]]
-* [[Project Maelstorm]]
 * [[TOR Network]]
-* [[Meganet]]
 * [[Storj]]
 * [[Bitmessage]]
 * [[Namecoin]]

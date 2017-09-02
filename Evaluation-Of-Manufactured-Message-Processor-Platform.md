@@ -1,35 +1,35 @@
 When a [[Message Processor Platform Manufacturer]] releases a new [[Message Processor Platform]] a number of different types of individual will investigate them in depth.
 
-[[Message Processor Technical Evaluator]]s
-[[Message Processor Competitor Evaluator]]s
-[[Message Processor OS Creator Evaluator]]s
-[[Message Processor OS Carrier Evaluator]]s
-[[Message Processor Development Kit Evaluator]]s
+* [[Message Processor Technical Evaluator]]s
+* [[Message Processor Competitor Evaluator]]s
+* [[Message Processor OS Creator Evaluator]]s
+* [[Message Processor OS Carrier Evaluator]]s
+* [[Message Processor Development Kit Evaluator]]s
 
 There are several features that a [[Message Processor Platform]] needs to have to ensure that it meets the anonymity and security requirements of the [[Secure Communication Infrastructure]]. 
 
-[[Message Processor Platform Dismantle-ability]]
-[[Message Processor Platform Investigate-ability]]
-[[Message Processor Platform Component Investigate-ability]]
-[[Message Processor Platform Test-ability]]
-[[Message Processor Platform Component Test-ability]]
-[[Message Processor Platform Tamper Perception]]
-[[Message Processor Platform Tamper Determination]]
-[[Message Processor Platform Tamper Response]]
-[[Message Processor Platform Tamper Resistance]]
-[[Message Processor Platform Information Security]]
-[[Message Processor Platform Physical Security]]
+* [[Message Processor Platform Dismantle-ability]]
+* [[Message Processor Platform Investigate-ability]]
+* [[Message Processor Platform Component Investigate-ability]]
+* [[Message Processor Platform Test-ability]]
+* [[Message Processor Platform Component Test-ability]]
+* [[Message Processor Platform Tamper Perception]]
+* [[Message Processor Platform Tamper Determination]]
+* [[Message Processor Platform Tamper Response]]
+* [[Message Processor Platform Tamper Resistance]]
+* [[Message Processor Platform Information Security]]
+* [[Message Processor Platform Physical Security]]
 
 There are several features that a [[Message Processor Platform]] might have that make it attractive to [[Message Processor Platform Host]]s, Message Processor OS Creator]]s and [[Message Processor OS Carriers]].
 
-[[Message Processor Platform Power Usage Profile]]
-[[Message Processor Platform Disaster Survival Option]]s
-[[Message Processor Platform Networking Option]]s
-[[Message Processor Platform Networking Capacity]]
-[[Message Processor Platform Processing Option]]s
-[[Message Processor Platform Processing Capacity]]
-[[Message Processor Platform Data Capacity]]
-[[Message Processor Platform Process-Data Separation Option]]s
-[[Message Processor Platform Physical Footprint]]
-[[Message Processor Platform Environmental Range]]
-[[Message Processor Platform Interface Standard]]s
+* [[Message Processor Platform Power Usage Profile]]
+* [[Message Processor Platform Disaster Survival Option]]s
+* [[Message Processor Platform Networking Option]]s
+* [[Message Processor Platform Networking Capacity]]
+* [[Message Processor Platform Processing Option]]s
+* [[Message Processor Platform Processing Capacity]]
+* [[Message Processor Platform Data Capacity]]
+* [[Message Processor Platform Process-Data Separation Option]]s
+* [[Message Processor Platform Physical Footprint]]
+* [[Message Processor Platform Environmental Range]]
+* [[Message Processor Platform Interface Standard]]s

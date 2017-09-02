@@ -2,6 +2,7 @@ When a [[Message Processor Platform Manufacturer]] releases a new [[Message Proc
 
 * [[Message Processor Platform Technical Evaluator]]s
 * [[Message Processor Platform Competitor Evaluator]]s
+* [[Message Processor Platform Host Evaluator]]s
 * [[Message Processor Platform OS Creator Evaluator]]s
 * [[Message Processor Platform OS Carrier Evaluator]]s
 * [[Message Processor Platform Development Kit Creator Evaluator]]s

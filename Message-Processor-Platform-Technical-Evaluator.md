@@ -4,7 +4,7 @@ These [[Curated Information List]]s would need the highest quality information. 
 
 These [[Curated Information List]]s would be willing to pay for the best information.
 
-[[Message Processor Technical Evaluator]]s earn value and improve their reputation by providing high quality information about the [[Message Processor Platform]]s that they evaluate.
+[[Message Processor Platform Technical Evaluator]]s earn value and improve their reputation by providing high quality information about the [[Message Processor Platform]]s that they evaluate.
 
 
 

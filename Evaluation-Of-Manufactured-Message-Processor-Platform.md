@@ -9,11 +9,11 @@ When a [[Message Processor Platform Manufacturer]] releases a new [[Message Proc
 
 There are several features that a [[Message Processor Platform]] needs to have to ensure that it meets the anonymity and security requirements of the [[Secure Communication Infrastructure]]. 
 
-* [[Message Processor Platform Dismantle-ability]]
-* [[Message Processor Platform Investigate-ability]]
-* [[Message Processor Platform Component Investigate-ability]]
-* [[Message Processor Platform Test-ability]]
-* [[Message Processor Platform Component Test-ability]]
+* [[Message Processor Platform Dismantle Ability]]
+* [[Message Processor Platform Investigate Ability]]
+* [[Message Processor Platform Component Investigate Ability]]
+* [[Message Processor Platform Test Ability]]
+* [[Message Processor Platform Component Test Ability]]
 * [[Message Processor Platform Tamper Perception]]
 * [[Message Processor Platform Tamper Determination]]
 * [[Message Processor Platform Tamper Response]]

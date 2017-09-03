@@ -1,0 +1,3 @@
+[[Integrated Message Processor OS And Client Development Kit Creator]]s have to investigate each and every [[Message Processor Platform]] and their [[Message Processor OS Development Kit]].
+
+The results of these investigation will make for very useful contributions from [[Integrated Message Processor OS And Client Development Kit Creator]]s acting as [[Message Processor Platform Technical Evaluator]]s.

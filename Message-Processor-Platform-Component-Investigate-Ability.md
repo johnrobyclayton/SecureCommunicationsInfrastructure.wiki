@@ -1,3 +1,5 @@
 A [[Message Processor Platform]] can be separable into multiple components. Each of these components needs to be in perfect working order and must not engage in any unexpected or undocumented behaviors. 
 
-The ease, efficiency, comprehensiveness and effectiveness of the testing of each and every component of a [[Message Processor Platform]] for correctness is an important feature when determining the quality of a [[Message Processor Platform]].
+Investigation of a component of a [[Message Processor Platform]] can be restricted by the use of proprietary technologies, trade secrets, legal restrictions, such as the DMCA, patent restrictions on testing technologies, design features and manufacturing methods.
+ 
+The ease, efficiency, comprehensiveness and effectiveness of the investigation of a [[Message Processor Platform]] component is in itself an important feature of a [[Message Processor Platform.

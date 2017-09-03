@@ -1,0 +1,3 @@
+A [[Message Processor Platform]] can be separable into multiple components. Each of these components needs to be in perfect working order and must not engage in any unexpected or undocumented behaviors. 
+
+The ease, efficiency, comprehensiveness and effectiveness of the testing of each and every component of a [[Message Processor Platform]] for correctness is an important feature when determining the quality of a [[Message Processor Platform]].

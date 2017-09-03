@@ -19,7 +19,7 @@ A [[Message Processor Platform Manufacturer]] that maintains the highest standar
 A [[Message Processor Platform Manufacturer]] that fails to maintain the highest standards when reviewing and reporting on [[Message Processor Platform]]s may:
 
 * Lose relevance in the opinions of people looking for useful information about [Message Processor Platform]]s
-* Be ignored by [[Message Processor Platform Manufacturers]] who are looking for early reviewers of their products.
+* Be ignored by [[Message Processor Platform Manufacturer]]s who are looking for early reviewers of their products.
 * Have their general reputation degrade.
   
 

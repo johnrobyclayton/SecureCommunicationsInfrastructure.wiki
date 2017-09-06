@@ -4,7 +4,7 @@ Primarily it will be [[Decrypt]]ing and [[Encrypt]]ing a large number of message
 
 It will be processing a large number of digital currency transactions of various types.
 
-It will be maintaining and using databases of [[Storage Server]]s, other [[Message Processor]]s, [[Curated Information List]]s, [[Storage Server Read List]]s, [[Storage Server Write List]]s, [[Payment Wallet]]s, [[Encryption Key]]s, [Decryption Key]]s, connection performance information, pricing information, exchange rates, reputation indicators and a plethora of other bits of information that will allow it to maximize its profitability.
+It will be maintaining and using databases of [[Storage Server]]s, other [[Message Processor]]s, [[Curated Information List]]s, [[Storage Server Read List]]s, [[Storage Server Write List]]s, [[Payment Wallet]]s, [[Encryption Key]]s, [[Decryption Key]]s, connection performance information, pricing information, exchange rates, reputation indicators and a plethora of other bits of information that will allow it to maximize its profitability.
 
 It will be mining a variety of digital currencies, both to maintain the financial infrastructure it depends on but also as another revenue stream.
 

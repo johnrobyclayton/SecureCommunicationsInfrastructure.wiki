@@ -14,5 +14,5 @@ Many of these disaster survival options would need to be closely integrated with
 
 All of these mechanism can contribute to the value of [[Message Processor Platform]]s that may need to function in unstable environments or need to survive disasters.
 
-Due to the demands of [[Message Processor Platform Tamper Resistance]], [[Message Processor Platform Information Security] and [[Message Processor Platform Physical Security]], disaster recovery is unlikely to be an option. 
+Due to the demands of [[Message Processor Platform Tamper Resistance]], [[Message Processor Platform Information Security]] and [[Message Processor Platform Physical Security]], disaster recovery is unlikely to be an option. 
 

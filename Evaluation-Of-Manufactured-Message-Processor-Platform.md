@@ -24,7 +24,7 @@ There are several features that a [[Message Processor Platform]] needs to have t
 There are several features that a [[Message Processor Platform]] might have, including those previously mentioned, that make it attractive to:
 * [[Message Processor Platform Host]]s who are going to buy them
 * [[Message Processor OS Creator]]s who are going to create [Message Processor OS]]es for them
-* [[Message Processor OS Carriers]] who are going to contribute to their reputations by choosing what [[Message Processor Platform]]s they are going to attempt loading [[Message Processor OS]]es onto.
+* [[Message Processor OS Carrier]]s who are going to contribute to their reputations by choosing what [[Message Processor Platform]]s they are going to attempt loading [[Message Processor OS]]es onto.
 
 * [[Message Processor Platform Power Usage Profile]]
 * [[Message Processor Platform Disaster Survival Option]]s

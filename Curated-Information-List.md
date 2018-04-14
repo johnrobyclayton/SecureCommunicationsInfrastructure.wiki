@@ -6,7 +6,7 @@ Some necessary [[Curated Information List]] subjects are:
 
 [[Message Processor List]]s This provides information on available [[Message Processor]]s.
 
-[[Information List Provider List]]s. This provides information on available [[Information List Provider]]s
+[[Curated Information List List]]s. This provides information on available [[Curated Information List]]s
 
 [[Hosted Message Processor Platform List]] This provides information on [[Hosted Message Processor Platform]]s that are looking for a [[Message Processor OS]].
 

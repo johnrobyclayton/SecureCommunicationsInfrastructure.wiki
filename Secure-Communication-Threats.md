@@ -6,11 +6,11 @@ Some ways in which [[Secure Communication Infrastructure]]s can be compromised:
 
 Political leadership can encourage providers of secure communications infrastructure to compromise the security of the infrastructure. 
 
-This can work when there are [[Secure Communication Infrastructure Operators]] within the [[Secure Communication Infrastructure]] that have the option of compromising the security of the infrastructure.
+This can work when there are [[Secure Communication Infrastructure Operator]]s within the [[Secure Communication Infrastructure]] that have the option of compromising the security of the infrastructure.
 
-Political pressure can be brought on the [[Secure Communication Infrastructure Operators]] that provide the [[Secure Communication Infrastructure]] to stop them engaging in the [[Secure Communication Infrastructure Operations]] that provide the [[Secure Communication Infrastructure]].
+Political pressure can be brought on the [[Secure Communication Infrastructure Operator]]s that provide the [[Secure Communication Infrastructure]] to stop them engaging in the [[Secure Communication Infrastructure Operation]]s that provide the [[Secure Communication Infrastructure]].
 
-Political pressure can also be used to compel [[Secure Communication Infrastructure Operators]] to provide corrupted [[Secure Communication Infrastructure]] to trap [[Secure Communication]]s in an environment that is not secure.  
+Political pressure can also be used to compel [[Secure Communication Infrastructure Operator]]s to provide corrupted [[Secure Communication Infrastructure]] to trap [[Secure Communication]]s in an environment that is not secure.  
 
 !!! Legal
 
@@ -18,7 +18,7 @@ Laws can be created that prohibit the supply of [[Secure Communication Infrastru
 
 Courts can issue warrants to compel the release of information. This can be the [[Secure Communication]] itself. It can be the identities of the [[Secure Communicator]]s. Or it can be information that can be used to reveal these pieces of information.
 
-Law Enforcement Officers can engage in undercover operations to compromise [[Secure Communication Infrastructure]] with the enforced co-operation of [[Secure Communicator]]s and [[Secure Communication Infrastructure Operators]].
+Law Enforcement Officers can engage in undercover operations to compromise [[Secure Communication Infrastructure]] with the enforced co-operation of [[Secure Communicator]]s and [[Secure Communication Infrastructure Operator]]s.
 
 !!! Technical
 
@@ -26,7 +26,7 @@ Individuals or groups with advanced technical means and skills at their disposal
 
 !!! Financial
 
-If the providers of [[Secure Communication Infrastructure Operators]] cannot provide for themselves or their families, they will not long be able to provide the [[Secure Communication Infrastructure]] that enables [[Secure Communication]]s. Political and legal pressures can be brought to bear to prevent [[Secure Communication Infrastructure Operators]] from being paid for providing [[Secure Communication]]s infrastructure. Financial institutions may be compelled by politics or Law to not provide financial services to [[Secure Communication Infrastructure Operators]]. The [[Secure Communicator]]s may not want to pay for the services. There are many potential threats to the business models of the [[Secure Communication Infrastructure Operators]] that can result in the [[Secure Communication Infrastructure]] no longer being provided.
+If the providers of [[Secure Communication Infrastructure Operator]]s cannot provide for themselves or their families, they will not long be able to provide the [[Secure Communication Infrastructure]] that enables [[Secure Communication]]s. Political and legal pressures can be brought to bear to prevent [[Secure Communication Infrastructure Operator]]s from being paid for providing [[Secure Communication]]s infrastructure. Financial institutions may be compelled by politics or Law to not provide financial services to [[Secure Communication Infrastructure Operator]]s. The [[Secure Communicator]]s may not want to pay for the services. There are many potential threats to the business models of the [[Secure Communication Infrastructure Operator]]s that can result in the [[Secure Communication Infrastructure]] no longer being provided.
 
 !!! Physical
 

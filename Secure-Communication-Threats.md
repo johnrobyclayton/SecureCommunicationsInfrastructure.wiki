@@ -4,7 +4,7 @@ Some ways in which [[Secure Communication Infrastructure]]s can be compromised:
 
 !!! Political
 
-Political leadership can encourage providers of [[Secure Communications Infrastructure]] to compromise the security of the infrastructure. 
+Political leadership can encourage providers of [[Secure Communication Infrastructure]] to compromise the security of the infrastructure. 
 
 This can work when there are [[Secure Communication Infrastructure Operator]]s within the [[Secure Communication Infrastructure]] that have the option of compromising the security of the infrastructure.
 

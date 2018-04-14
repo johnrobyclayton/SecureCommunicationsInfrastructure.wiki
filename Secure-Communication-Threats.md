@@ -1,39 +1,39 @@
-The reasons for needing secure communications are many and varied. They all come down to someone wanting the security and someone else wanting to break that security. This results in conflict. This conflict itself has brought down many providers of secure communication. Some of the parties wanting to break secure communication have had more than enough political, legal, technical, financial or physical power to overwhelm all of the securing mechanism. 
+The reasons for needing secure communications are many and varied. They all come down to someone wanting the security and someone else wanting to break that security. This results in conflict. This conflict itself has brought down many providers of secure communication. Some of the parties wanting to break secure communication have had more than enough political, legal, technical, financial or physical power to overwhelm all of the securing mechanisms. 
 
-Some ways in which secure communication infrastructures can be compromised:
+Some ways in which [[Secure Communication Infrastructure]]s can be compromised:
 
 !!! Political
 
 Political leadership can encourage providers of secure communications infrastructure to compromise the security of the infrastructure. 
 
-This can work when there are [[Actors]] within the infrastructure that have the option of compromising the security of the infrastructure.
+This can work when there are [[Secure Communication Infrastructure Operators]] within the [[Secure Communication Infrastructure]] that have the option of compromising the security of the infrastructure.
 
-Political pressure can be brought on the [[Actors]] that provide the infrastructure to stop them engaging in the [[Actions]] that provide the infrastructure.
+Political pressure can be brought on the [[Secure Communication Infrastructure Operators]] that provide the [[Secure Communication Infrastructure]] to stop them engaging in the [[Secure Communication Infrastructure Operations]] that provide the [[Secure Communication Infrastructure]].
 
-Political pressure can also be used to compel [[Actors]] to provide corrupted infrastructure to trap secure communications in an environment that is not secure.  
+Political pressure can also be used to compel [[Secure Communication Infrastructure Operators]] to provide corrupted [[Secure Communication Infrastructure]] to trap [[Secure Communication]]s in an environment that is not secure.  
 
 !!! Legal
 
-Laws can be created that prohibit the supply of secure communications infrastructure to individuals or classes of individuals.
+Laws can be created that prohibit the supply of [[Secure Communication Infrastructure]] to individuals or classes of individuals.
 
-Courts can issue warrants to compel the release of information. This can be the secure communication itself. It can be the identities of the sender or receiver. Or it can be information that can be used to reveal these pieces of information.
+Courts can issue warrants to compel the release of information. This can be the [[Secure Information]] itself. It can be the identities of the [[Secure Communicator]]s. Or it can be information that can be used to reveal these pieces of information.
 
-Law Enforcement Officers can engage in undercover operations to compromise secure communications infrastructures with the enforced co-operation of secure communication providers.
+Law Enforcement Officers can engage in undercover operations to compromise [[Secure Communication Infrastructure]] with the enforced co-operation of [[Secure Communicator]]s and [[Secure Communication Infrastructure Operators]].
 
 !!! Technical
 
-Individuals or groups with advanced technical means and skills at their disposal always provide a threat to secure communications. The only defense against this is a continuing effort to improve the technology and skills related to the provision of secure communications.
+Individuals or groups with advanced technical means and skills at their disposal always provide a threat to [[Secure communication]]s. The only defense against this is a continuing effort to improve the technology and skills related to the provision of [[Secure Communication]]s through the continued development of the [[Secure Communication Infrastructure]].
 
 !!! Financial
 
-If the providers of secure communications cannot provide for themselves or their families, they will not long be able to provide secure communications. Political and legal pressures can be brought to bear to prevent providers from being paid for providing secure communications infrastructure. Financial institutions may be compelled by politics or Law to not provide financial services to providers of secure communications. The users of secure communications may not want to pay for the services. There are many potential threats to the business models of the providers of secure communications infrastructure that can result in the secure communication infrastructure no longer being provided.
+If the providers of [[Secure Communication Infrastructure Operators]] cannot provide for themselves or their families, they will not long be able to provide the [[Secure Communication Infrastructure]] that enables [[Secure Communication]]s. Political and legal pressures can be brought to bear to prevent [[Secure Communication Infrastructure Operators]] from being paid for providing [[Secure Communication]]s infrastructure. Financial institutions may be compelled by politics or Law to not provide financial services to [[Secure Communication Infrastructure Operators]]. The [[Secure Communicator]]s may not want to pay for the services. There are many potential threats to the business models of the [[Secure Communication Infrastructure Operators]] that can result in the [[Secure Communication Infrastructure]] no longer being provided.
 
 !!! Physical
 
-Physical force may be the crudest method for violating a secure communications infrastructure, but, it is at the foundation of all of the other threats that a communications infrastructure has to endure.
+Physical force may be the crudest method for violating a [[Secure Communication Infrastructure]], but, it is at the foundation of all of the other threats that a [[Secure Communication Infrastructure]] has to endure.
 
 Some physical force is irresistible. Anything that is capable of destroying our technological civilization will also make secure communication moot.
 
-One physical force that cannot be denied is time. People die, businesses close down, technologies change. How can a secure communications infrastructure survive such changes to its very fabric?
+One physical force that cannot be denied is time. People die, businesses close down, technologies change. How can a [[Secure Communication Infrastructure]] survive such changes to its very fabric?
 
 !! The [[Secure Communication Infrastructure]] is heavily resistant to any threats that are less than the destruction of our technological civilization.

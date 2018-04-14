@@ -10,15 +10,15 @@ The [[Message Processor Platform Manufacturer]] may offer inducements to the [[M
 
 The [[Message Processor Platform Manufacturer]] may offer early access to their product to the [[Message Processor Platform Host]] in order to get an early review of their product. This would result in useful information being provided to the market earlier than it may have been otherwise. 
 
-A [[Message Processor Platform Manufacturer]] that maintains the highest standards when reviewing and reporting on [[Message Processor Platform]]s may:
+A [[Message Processor Platform Host]] that maintains the highest standards when reviewing and reporting on [[Message Processor Platform]]s may:
 
 * Earn more money as a [[Message Processor Platform Technical Evaluator]]s
 * Have earlier access to future [[Message Processor Platform]] products 
 * Have their general reputation improve
 
-A [[Message Processor Platform Manufacturer]] that fails to maintain the highest standards when reviewing and reporting on [[Message Processor Platform]]s may:
+A [[Message Processor Platform Host]] that fails to maintain the highest standards when reviewing and reporting on [[Message Processor Platform]]s may:
 
-* Lose relevance in the opinions of people looking for useful information about [Message Processor Platform]]s
+* Lose relevance in the opinions of people looking for useful information about [[Message Processor Platform]]s
 * Be ignored by [[Message Processor Platform Manufacturer]]s who are looking for early reviewers of their products.
 * Have their general reputation degrade.
   

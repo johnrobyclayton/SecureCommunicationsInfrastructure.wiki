@@ -16,7 +16,7 @@ Political pressure can also be used to compel [[Secure Communication Infrastruct
 
 Laws can be created that prohibit the supply of [[Secure Communication Infrastructure]] to individuals or classes of individuals.
 
-Courts can issue warrants to compel the release of information. This can be the [[Secure Information]] itself. It can be the identities of the [[Secure Communicator]]s. Or it can be information that can be used to reveal these pieces of information.
+Courts can issue warrants to compel the release of information. This can be the [[Secure Communication]] itself. It can be the identities of the [[Secure Communicator]]s. Or it can be information that can be used to reveal these pieces of information.
 
 Law Enforcement Officers can engage in undercover operations to compromise [[Secure Communication Infrastructure]] with the enforced co-operation of [[Secure Communicator]]s and [[Secure Communication Infrastructure Operators]].
 

@@ -1,6 +1,6 @@
 When a [[Storage Server]] receives any [[Encrypted Storage Server Upload File]]s they will be able to record the network address that the [[Encrypted Storage Server Upload File]]s come from. This is the [[Origin Network Address]].
 
-This is the first stage of information required to identify the source of an [[Encrypted Communication]].
+This is the first stage of information required to identify the source of an [[Secure Communication]].
 
 The [[Storage Server Maintainer]] might use this information as part of how they allocate bandwidth to their own network connections.
 

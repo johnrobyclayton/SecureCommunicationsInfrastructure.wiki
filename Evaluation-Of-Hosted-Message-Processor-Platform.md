@@ -1,0 +1,5 @@
+When a [[Message Process OS Carrier]] arrives at the location of a [[Message Processor Platform Host]] to attempt to load a [[Message Processor OS]] into a [[Hosted Message Processor Platform]] they will have a variety of tasks. 
+
+Among these tasks is to investigate any [[Hosted Message Processor Platform]]s they attempt to load [[Message Processor OS]]es into. This investigation is to identify any modifications to the [[Message Processor Platform]] from the [[Message Processor Platform Specification]]s. It is also to identify any issues with the operating environment that indicate that the [[Hosted Message Processor Platform]] may be compromised.
+
+The [[Message Processor Platform Host]]'s willingness to allow such an investigation will make up part of the  [[Evaluation Of Message Processor Platform Host]].   

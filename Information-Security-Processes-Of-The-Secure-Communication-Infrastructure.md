@@ -13,7 +13,7 @@ The reputation of [[Storage Server Maintainer]]s is dependent of the data that i
 
 # Preventing unwanted information modification
 
-All information being communicated between [[Secure Communicator]]s will be [[Encrypted]]. Al information stored will be [[Encrypted]]. All information can be digitally signed to prove that the information has not been modified by anyone other than the author.
+All information being communicated between [[Secure Communicator]]s will be [[Encrypt]]ed. Al information stored will be [[Encrypt]]ed. All information can be digitally signed to prove that the information has not been modified by anyone other than the author.
 
 # Securely deleting information
 

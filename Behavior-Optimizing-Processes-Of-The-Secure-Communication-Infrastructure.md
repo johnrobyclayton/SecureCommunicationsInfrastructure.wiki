@@ -12,9 +12,10 @@ There are a number of behaviors that need to be encouraged.
 
 A very important property of any communications infrastructure is [[Timely And Reliable Delivery Of Messages]].
 
-An anonymous communications infrastructure needs to keep the links between endpoint communicators secure. 
+An anonymous communications infrastructure needs to keep the links between endpoint [[Secure Communicator]]s secure. 
 
 [[Message Processor]]s serve a critical role in maintaining the anonymity of the [[Secure Communication Infrastructure]]. [[Maintaining The Security Of Message Processors]] is very important. 
 
 Information stored in [[Storage Server]]s is protected from being accessed by virtue of being [[Encrypt]]ed, in most cases multiple times over. The proper functioning of the [[Secure Communication Infrastructure]] should not rely on any specific behavior from [[Storage Server]]s that is not already dealt with through reputation and market forces.
 
+[[Storage Server]]s must be locatable to enable [Secure Communicator]]s to contact them. [[Storage Server]]s also need significant physical plant for the purposes of data storage.

@@ -14,7 +14,7 @@ A [[Message Processor OS Image Store]] would need to travel well as there would 
 
 * Features
 
-A [[Message Processor OS Image Store]] might have its own communication features to enable it to process [[Message Processor OS Carrier Payment File]]s or to download further [[Encrypted Message Processor OS Component File]]. There may be other features that make it useful to [[Message Processor OS Carrier]]s
+A [[Message Processor OS Image Store]] might have its own communication features to enable it to process [[Message Processor OS Carrier Payment Wallet By Message Processor OS]] files, [[Message Processor OS Carrier Payment Wallet By Message Processor OS Carrier]] files or to download further [[Encrypted Message Processor OS Component File]]. There may be other features that make it useful to [[Message Processor OS Carrier]]s
 
 * Interoperability
 

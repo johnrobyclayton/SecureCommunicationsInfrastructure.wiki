@@ -1,6 +1,6 @@
-[[Message Processor OS Carrier]]'s can evaluate the performance of [[Message Processor Image Store]]s.
+[[Message Processor OS Carrier]]'s can evaluate the performance of [[Message Processor OS Image Store]]s.
 
-[[Message Processor Platform Host]]'s can evaluate the performance of [[Message Processor Image Store]]s.
+[[Message Processor Platform Host]]'s can evaluate the performance of [[Message Processor OS Image Store]]s.
 
 Factors that can impact the [[Evaluation Of Message Processor OS Image Store]] are:
 

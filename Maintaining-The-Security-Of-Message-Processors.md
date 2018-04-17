@@ -34,9 +34,9 @@ The information collected from the [[Evaluation Of Manufactured Message Processo
 
 The information collected from the [[Evaluation Of Hosted Message Processor Platform]] and the [[Evaluation Of Message Processor Platform Host]] will both contribute to the [[Reputation Of Message Processor Platform Host]]. 
 
-[[Evaluation Of Message Processor Image Store Device]] describes what can be done to investigate a [[Message Processor OS Image Store]] as a device.  
+[[Evaluation Of Message Processor Image Store]] describes what can be done to investigate a [[Message Processor OS Image Store]] as a device.  
 
-The information collected from the [[Evaluation Of Message Processor Image Store Device]] will contribute to the [[Reputation Of Message Processor OS Image Store]]. 
+The information collected from the [[Evaluation Of Message Processor Image Store]] will contribute to the [[Reputation Of Message Processor OS Image Store]]. 
 
 [[Evaluation Of Message Processor OS Carrier]] describes what can be done to investigate a [[Message Processor OS Carrier]]
 

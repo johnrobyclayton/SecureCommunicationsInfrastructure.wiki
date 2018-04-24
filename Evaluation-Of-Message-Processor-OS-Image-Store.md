@@ -20,3 +20,6 @@ A [[Message Processor OS Image Store]] might have its own communication features
 
 Different [[Message Processor Platform]]s may have different interface standards and technologies. The more technologies and standards that a [[Message Processor OS Image Store]] can inter operate with the greater utility it will have.
 
+* Investigate ability
+
+A [[Message Processor OS Image Store]] can be used to compromise a [[Message Processor Platform]]. A compromised [[Message Processor OS Image Store]] can be sold to a [[Message Processor OS Carrier]]. A [[Message Processor OS Image Store]] that can be effectively investigated and proven to not be compromised and can be proven to not be a threat to [[Hosted Message Processor Platform]]s.

@@ -29,13 +29,7 @@ The [[Behavior Optimizing Processes Of The Secure Communication Infrastructure]]
 The [[Compliance Processes Of The Secure Communication Infrastructure]] describes how the various entities can comply with all legal requirements without negatively affecting the effectiveness of the infrastructure.
 
 
-There are several other projects that provide facilities that overlap with the [[Secure Communication Infrastructure]]:
+There are several other projects that provide facilities that overlap with the [[Secure Communication Infrastructure]]. Some that would work well with the [[Secure Communication Infrastructure]] are:
 
-* [[ZeroNet]]
-* [[MaidSafe]]
 * [[TOR Network]]
-* [[Storj]]
-* [[Bitmessage]]
-* [[Namecoin]]
 * [[IPFS]]
-* [[Solid]]

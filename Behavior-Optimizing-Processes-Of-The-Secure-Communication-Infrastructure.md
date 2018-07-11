@@ -18,4 +18,4 @@ An anonymous communications infrastructure needs to keep the links between endpo
 
 Information stored in [[Storage Server]]s is protected from being accessed by virtue of being [[Encrypt]]ed, in most cases multiple times over. The proper functioning of the [[Secure Communication Infrastructure]] should not rely on any specific behavior from [[Storage Server]]s that is not already dealt with through reputation and market forces.
 
-[[Storage Server]]s must be locatable to enable [Secure Communicator]]s to contact them. [[Storage Server]]s also need significant physical plant for the purposes of data storage.
+[[Storage Server]]s must be locatable to enable [[Secure Communicator]]s to contact them. [[Storage Server]]s also need significant physical plant for the purposes of data storage.

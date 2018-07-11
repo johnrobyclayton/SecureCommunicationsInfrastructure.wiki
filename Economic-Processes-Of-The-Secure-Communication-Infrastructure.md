@@ -59,5 +59,5 @@ A [[Secure Communicator]] can have [[Secure Communicator Revenue]]
 * [[Message Processor Platform Manufacturer]]s are [[Secure Communicator]]s
 
 
-As can be seen, the [[Secure Communication Infrastructure]] is, economically, richly interconnected. There are multiple opportunities for all players to develop income streams.
+As can be seen, the [[Secure Communication Infrastructure]] is economically richly interconnected. There are multiple opportunities for all players to develop income streams.
 

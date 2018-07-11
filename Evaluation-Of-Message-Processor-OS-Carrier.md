@@ -36,5 +36,5 @@ A [[Message Processor OS Carrier]] is responsible for evaluating the conditions 
 
 * Rate of [[Message Processor OS File]] Loading success.
 
-The success rate of a [[Message Processor OS Carrier]] in loading [[Message Processor OS File]]s into [[Hosted Message Processor Platform]]s is a function on of the number of [[Encrypted Message Processor OS Component File]]s that they bring to each [[Hosted  Message Processor Platform]]. This would be determined by the currency of the [[Encrypted Message Processor Component File]]s they have and the size and number of 
-[[Message Processor Image Store]]s that they have.
+The success rate of a [[Message Processor OS Carrier]] in loading [[Message Processor OS File]]s into [[Hosted Message Processor Platform]]s is a function on of the number of [[Encrypted Message Processor OS Component File]]s that they bring to each [[Hosted Message Processor Platform]]. This would be determined by the currency of the [[Encrypted Message Processor OS Component File]]s they have and the size and number of 
+[[Message Processor OS Image Store]]s that they have.

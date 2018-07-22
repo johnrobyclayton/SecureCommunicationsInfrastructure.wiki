@@ -10,9 +10,9 @@ An effective [[Secure Communication Infrastructure]] must allow any individual o
 
 [[Storage Server Maintainer Compliance]] describes how [[Storage Server Maintainer]]s might be required to comply with legal requests and how the [[Secure Communication Infrastructure]] maintains its integrity while allowing [[Storage Server Maintainer]]s the freedom to comply with all lawful requests.
 
-[[Curated Information List Maintainer Compliance]] describes how [[Curated Information List Maintainer]]s might be required to comply with legal requests and how the [[Secure Communication Infrastructure]] maintains its integrity while allowing [[Curated Information List Maintainer]]s the freedom to comply with all lawful requests.
+[[Curated Information List Maintainer Compliance]] describes how [[Curated Information List Administrator]]s might be required to comply with legal requests and how the [[Secure Communication Infrastructure]] maintains its integrity while allowing [[Curated Information List Administrator]]s the freedom to comply with all lawful requests.
 
 [[Message Processor OS Creator Compliance]] describes how [[Message Processor OS Creator]]s might be required to comply with legal requests and how the [[Secure Communication Infrastructure]] maintains its integrity while allowing [[Message Processor OS Creator]]s the freedom to comply with all lawful requests.
 
-[[Message Processor OS Creator Compliance]] describes how [[Message Processor OS Creator]]s might be required to comply with legal requests and how the [[Secure Communication Infrastructure]] maintains its integrity while allowing [[Message Processor OS Creator]]s the freedom to comply with all lawful requests.
+[[Message Processor Platform Technical Evaluator Compliance]] describes how [[Message Processor Platform Technical Evaluator]]s might be required to comply with legal requests and how the [[Secure Communication Infrastructure]] maintains its integrity while allowing [[Message Processor Platform Technical Evaluator]]s the freedom to comply with all lawful requests.
 

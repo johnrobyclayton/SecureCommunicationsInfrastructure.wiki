@@ -8,7 +8,7 @@ This wiki describes an infrastructure that:
 * Implements a robust economic model that allows all users and providers of the infrastructure to maximize the value they can extract from the performance of the infrastructure.
 
 
-There are a variety of secure communication methods in use today. They provide a variety of services are of varying quality and robustness
+There are a variety of secure communication methods in use today. They provide a variety of services and are of varying quality and robustness.
 
 There are many [[Secure Communication Facets]] provided by the [[Secure Communication Infrastructure]].
 

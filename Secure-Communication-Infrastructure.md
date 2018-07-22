@@ -28,6 +28,7 @@ The [[Behavior Optimizing Processes Of The Secure Communication Infrastructure]]
 
 The [[Compliance Processes Of The Secure Communication Infrastructure]] describes how the various entities can comply with all legal requirements without negatively affecting the effectiveness of the infrastructure.
 
+The [[Scaling Issue Management Processes Of The Secure Communication Infrastructure]] describes the scaling issues that would be faced by the [[Secure Communication Infrastructure]] as it grows and the processes that are used to manage these issues. 
 
 There are several other projects that provide facilities that overlap with the [[Secure Communication Infrastructure]]. Some that would work well with the [[Secure Communication Infrastructure]] are:
 

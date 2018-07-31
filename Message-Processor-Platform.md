@@ -1,4 +1,4 @@
-Accept [[Message Processor Platform Signature Verification Key File]] from the [[Message Processor Platform Host]].
+Accept [[Hosted Message Processor Platform Signature Verification Key File]] from the [[Message Processor Platform Host]].
 
 Accept [[Hosted Message Processor Platform Decryption Key File]] from the [[Message Processor Platform Host]].
 
@@ -10,6 +10,6 @@ Decrypt [[Encrypted Message Processor OS Component File]]s using [[Hosted Messag
 
 XOR pairs of potential [[Decrypted Message Processor OS Component File]]s to produce [[Message Processor OS Candidate Block File]].
 
-Check potential [[Message Processor OS Candidate Block File]] for presence of valid [[Message Processor OS File]] and valid [[Message Processor OS Signature File]].
+Check potential [[Message Processor OS Candidate Block File]] for presence of valid [[Message Processor OS File]] and valid [[Hosted Message Processor OS Signature File]].
 
 Load valid [[Message Processor OS File]] as a [[Message Processor OS]].

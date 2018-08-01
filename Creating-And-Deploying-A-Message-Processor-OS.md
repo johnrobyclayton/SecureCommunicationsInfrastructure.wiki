@@ -11,6 +11,6 @@
 * Create a [[Random Data Block]] that is the same size as the [[Message Processor OS Candidate Block File]].
 * The [[Random Data Block]] then becomes the first [[Decrypted Message Processor OS Component File]].
 * Combine the [[Message Processor OS Candidate Block File]] and the [[Random Data Block]] using the XOR method to create the second [[Decrypted Message Processor OS Component File]]. 
-* [[Encrypt]] both [[Decrypted Message Processor OS Component File]]s with the [[Message Processor Platform Encryption Key]] and the [[Encryption Method]] supplied in the [[Hosted Message Processor Platform Declaration Block File]] to create two [[Encrypted Message Processor OS Component File]].
+* [[Encrypt]] both [[Decrypted Message Processor OS Component File]]s with the [[Hosted Message Processor Platform Encryption Key]] and the [[Encryption Method]] supplied in the [[Hosted Message Processor Platform Declaration Block File]] to create two [[Encrypted Message Processor OS Component File]].
 * Send each [[Encrypted Message Processor OS Component File]] to different [[Curated Information List]]s that host such files. Each one should be sent separately and anonymously to prevent anyone else being able to associate the two files with each other or to the [[Message Processor OS Creator]].
  

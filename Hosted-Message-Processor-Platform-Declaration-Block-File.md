@@ -12,4 +12,4 @@ It contains a [[Rental Information Block File]] so the [[Message Processor OS Cr
 
 It contains a [[Signature Generation Key File]] and a [[Signature Generation Method]] so that the [[Message Processor OS Creator]] can [[Cryptographically Sign]] so that the [[Hosted Message Processor Platform]] can verify that the [[Message Processor OS]] has been created in response to a request from the [[Message Processor Platform Host]]. 
 
-Contains a [[Message Processor Platform Encryption Key]] and an [[Encryption Method]] so the XORed components can only be read and combined by the [[Hosted Message Processor Platform]].
+Contains a [[Hosted Message Processor Platform Encryption Key]] and an [[Encryption Method]] so the XORed components can only be read and combined by the [[Hosted Message Processor Platform]].

@@ -1,3 +1,3 @@
 Contains a [[Message Processor OS File]]
 
-Contains a [[Message Processor OS Signature File]]
+Contains a [[Hosted Message Processor OS Signature File]]

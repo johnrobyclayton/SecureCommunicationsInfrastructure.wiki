@@ -2,14 +2,14 @@ All users and providers can promote the use and performance of the [[Secure Comm
 
 [[Secure Communicator]]s can use [[Message Processor]]s that are new and do not already have a good reputation for low priority and low value [[Secure Communication]]s. 
 
-This provides the [[Message Processor OS Creator]] with a small amount of funds to help defray [[Message Processor Expense]]s. 
+This provides the [[Message Processor OS Creator]] with a small amount of funds to help defray [[Message Processor Expenses]]. 
 
 The Secure Communicator would also report the performance of the [[Message Processor]] to [[Curated Information List]]s that record the performance of links between [[Storage Server]]s. If the [[Message Processor]] succeeds in processing the message that it receives and passing it onto the appropriate [[Storage Server]] then the [[Reputation Of Message Processor]] will be improved.
 
 
 [[Secure Communicator]]s can use [[Storage Server]]s that are new and do not already have a good reputation for low priority and low value [[Secure Communication]]s. 
 
-This provides the [[Storage Server Maintainer]] with a small amount of funds to help defray [[Storage Server Maintainer Expense]]s. 
+This provides the [[Storage Server Maintainer]] with a small amount of funds to help defray [[Storage Server Maintainer Expenses]]. 
 
 The Secure Communicator would also report the performance of the [[Storage Server]] to [[Curated Information List]]s that record the performance of links between [[Storage Server]]s. If the [[Storage Server]] succeeds in passing the message to the appropriate [[Message Processor]] then the [[Reputation Of Storage Server]] will be improved.
 

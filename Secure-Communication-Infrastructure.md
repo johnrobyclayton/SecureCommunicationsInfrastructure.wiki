@@ -30,6 +30,11 @@ The [[Compliance Processes Of The Secure Communication Infrastructure]] describe
 
 The [[Scaling Issue Management Processes Of The Secure Communication Infrastructure]] describes the scaling issues that would be faced by the [[Secure Communication Infrastructure]] as it grows and the processes that are used to manage these issues. 
 
+The [[Promotional Processes Of The Secure Communication Infrastructure]] describes how current users and providers of the [[Secure Communication Infrastructure]] can promote the use and performance of the [[Secure Communication Infrastructure]].
+ 
+The [[Ethics Of The Secure Communication Infrastructure]] discusses the ethical issues surrounding the [[Secure Communication Infrastructure]].
+
+
 There are several other projects that provide facilities that overlap with the [[Secure Communication Infrastructure]]. Some that would work well with the [[Secure Communication Infrastructure]] are:
 
 * [[TOR Network]]

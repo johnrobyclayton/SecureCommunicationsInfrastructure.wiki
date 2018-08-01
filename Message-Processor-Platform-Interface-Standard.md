@@ -1,4 +1,4 @@
-A [[Message Processor Platform Host]] needs to load a [[Signature File]] containing a [[Signature Verification Key]] and [[Signature Verification Method]] that is used to verify the [[Message Processor OS Signature File]] into a [[Hosted Message Processor Platform]].
+A [[Message Processor Platform Host]] needs to load a [[Signature File]] containing a [[Signature Verification Key]] and [[Signature Verification Method]] that is used to verify the [[Hosted Message Processor OS Signature File]] into a [[Hosted Message Processor Platform]].
 
 A [[Message Processor Platform Host]] needs to load a [[Hosted Message Processor Platform Decryption Key File]] containing a [[Decryption Key]] and [[Decryption Method]] that is used to attempt [[Decrypt]]ion of [[Encrypted Message Processor OS Component File]]s.
 

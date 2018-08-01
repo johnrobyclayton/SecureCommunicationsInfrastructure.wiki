@@ -6,8 +6,8 @@
 * Develop a [[Message Processor OS]] 
 * Test the [[Message Processor OS]] using emulators supplied in the [[Message Processor OS Development Kit]].
 * Create a [[Message Processor OS File]] that is ready for loading into a [[Message Processor Platform]]
-* Create a [[Message Processor OS Signature File]] using the [[Signature Generation Key]] and the [[Signature Generation Method]] , specified in the [[Hosted Message Processor Platform Declaration Block File]] applied to the [[Message Processor OS File]].
-* Combine the [[Message Processor OS File]] and the [[Message Processor OS Signature File]] into a [[Message Processor OS Candidate Block File]].
+* Create a [[Hosted Message Processor OS Signature File]] using the [[Signature Generation Key]] and the [[Signature Generation Method]] , specified in the [[Hosted Message Processor Platform Declaration Block File]] applied to the [[Message Processor OS File]].
+* Combine the [[Message Processor OS File]] and the [[Hosted Message Processor OS Signature File]] into a [[Message Processor OS Candidate Block File]].
 * Create a [[Random Data Block]] that is the same size as the [[Message Processor OS Candidate Block File]].
 * The [[Random Data Block]] then becomes the first [[Decrypted Message Processor OS Component File]].
 * Combine the [[Message Processor OS Candidate Block File]] and the [[Random Data Block]] using the XOR method to create the second [[Decrypted Message Processor OS Component File]]. 

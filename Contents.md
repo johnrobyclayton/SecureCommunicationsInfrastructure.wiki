@@ -17,6 +17,8 @@
 * [[Economic Processes Of The Secure Communication Infrastructure]]
 * [[Information Security Processes Of The Secure Communication Infrastructure]]
 * [[Introductory Processes Of The Secure Communication Infrastructure]]
+* [[Promotional Processes Of The Secure Communication Infrastructure]]
+* [[Ethics Of The Secure Communication Infrastructure]]
 
 * [[Secure Communication Infrastructure Operator]]
 
@@ -108,7 +110,7 @@
 * [[Message Processor OS Carrier Payment Wallet By Message Processor OS]]
 * [[Message Processor OS Development Kit]]
 * [[Message Processor OS File]]
-* [[Message Processor OS Signature File]]
+* [[Hosted Message Processor OS Signature File]]
 * [[Message Processor OS Update Block File]]
 * [[Signed Message Processor OS Block File]]
 
@@ -122,6 +124,7 @@
 * [[Hosted Message Processor Platform Encryption Key]]
 * [[Hosted Message Processor Platform Signature Verification Key File]]
 * [[Signed Message Processor OS Block File]]
+* [[Hosted Message Processor OS Signature File]]
 
 # [[Message Processor Platform]]
 

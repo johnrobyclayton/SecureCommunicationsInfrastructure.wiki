@@ -78,11 +78,3 @@ But what if some element of the infrastructure observes that there is something 
 
 We all have a responsibility to ensure bad things do not happen to others if we can do so but this does not mean that we stop engaging in ethical activities simply because some bad actor knows how to utilise the activities in support of their own bad actions.
 
-
-
-
-This can include the transport of the Explosive Device by individuals that are not aware of who sent the device the nature of what they are carrying, or the Explosive Device may be disguised as some other type of object.
-
- 
-
-

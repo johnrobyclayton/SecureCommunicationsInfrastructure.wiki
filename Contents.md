@@ -278,7 +278,7 @@
 * [[Create Signature Generation Key Signature Verification Key Pair]]
 * [[Create Signature Verification Key File]]
 * [[Hosted Message Processor OS Signature File]]
-* [[Message Processor Platform Signature Verification Key File]]
+* [[Hosted Message Processor Platform Signature Verification Key File]]
 * [[Signature File]]
 * [[Signature Generation Key File]]
 * [[Signature Generation Key]]

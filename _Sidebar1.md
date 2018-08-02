@@ -1,4 +1,4 @@
-[[Home]]
-[[Secure Communication Infrastructure]]
-[[Contents]]
-[[Index]]
+* [[Home]]
+* [[Secure Communication Infrastructure]]
+* [[Contents]]
+* [[Index]]

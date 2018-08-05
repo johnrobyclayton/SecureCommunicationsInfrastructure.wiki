@@ -19,7 +19,6 @@
 * [[Introductory Processes Of The Secure Communication Infrastructure]]
 * [[Promotional Processes Of The Secure Communication Infrastructure]]
 * [[Ethics Of The Secure Communication Infrastructure]]
-
 * [[Secure Communication Infrastructure Operator]]
 
 

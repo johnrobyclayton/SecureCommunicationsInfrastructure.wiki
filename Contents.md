@@ -219,7 +219,12 @@
 * [[Digital Currency Exchange Rate File]]
 * [[Digital Currency Exchange Rates List]]
 * [[Digital Currency List File]]
-* [[Digital Currency]]
+
+# [[Blockchain Processing]]
+
+* [[Storage Server As Blockchain Store]]
+* [[Message Processor As Miner]]
+
 
 # [[Block File]]
 
@@ -320,7 +325,49 @@
 * [[Storage Servers Acting As Exit-Node]]
 * [[Storage Servers Acting As Guard-Node]]
 
+# [[Reputation]]
+
+* [[Reputation List]]
+* [[Reputation Transfer]]
+* [[Reputation Of Message Processor]]
+* [[Reputation Of Message Processor OS Creator]]
+* [[Reputation Of Storage Server]]
+* [[Reputation Of Storage Server Maintainer]]
+* [[Reputation Of Curated Information List]]
+* [[Reputation Of Curated Information List Administrator]]
+* [[Reputation Of Message Processor Platform Manufacturer]]
+* [[Reputation Of Manufactured Message Processor Platform]]
+* [[Reputation Of Message Processor OS Image Store]]
+* [[Reputation Of Message Processor Platform Host]]
+* [[Reputation Of Message Processor OS Carrier]]
+* [[Reputation Of Curated Information List Information Source]]
+* [[Reputation Of Curated Information List Information User]]
+* [[Reputation Of Hosted Message Processor Platform]]
+
+# [[Evaluation]]
+
+* [[Evaluation Of Message Processor]]
+* [[Evaluation Of Message Processor OS Creator]]
+* [[Evaluation Of Storage Server]]
+* [[Evaluation Of Storage Server Maintainer]]
+* [[Evaluation Of Curated Information List]]
+* [[Evaluation Of Curated Information List Administrator]]
+* [[Evaluation Of Message Processor Platform Manufacturer]]
+* [[Evaluation Of Manufactured Message Processor Platform]]
+* [[Evaluation Of Message Processor OS Image Store]]
+* [[Evaluation Of Message Processor Platform Host]]
+* [[Evaluation Of Message Processor OS Carrier]]
+* [[Evaluation Of Curated Information List Information Source]]
+* [[Evaluation Of Curated Information List Information User]]
+* [[Evaluation Of Hosted Message Processor Platform]]
 
 
+# [[Message Processor Platform Technical Evaluator]]
+
+* [[Message Processor Platform Competitor Evaluator]]
+* [[Message Processor Platform Development Kit Creator Evaluator]]
+* [[Message Processor Platform Host Evaluator]]
+* [[Message Processor Platform OS Carrier Evaluator]]
+* [[Message Processor Platform OS Creator Evaluator]]
 
 

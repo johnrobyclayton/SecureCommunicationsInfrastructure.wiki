@@ -54,6 +54,7 @@
 * [[Message Processor Product Prioritization]]
 * [[Routing A Message Through A Message Processor]]
 * [[Virtual Message Processor]]
+* [[Message Processor Revenue]]
 
 # [[Message Processor OS Creator]]
 

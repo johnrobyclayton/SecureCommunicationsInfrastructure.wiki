@@ -4,7 +4,7 @@ This wiki describes an infrastructure that:
 
 * Provides a [[Secure And Anonymous Communications Layer]].
 * Provides [[Secure And Anonymous Payment]] methods for paying the providers of the [[Software Layer Of The Secure Communication Infrastructure]].
-* Provides secure payment to providers of the [[Hardware Layer Of The Infrastructure]].
+* Provides secure payment to providers of the [[Hardware Layer Of The Secure Communication Infrastructure]].
 * Implements a robust economic model that allows all users and providers of the infrastructure to maximize the value they can extract from the performance of the [[Secure Communication Infrastructure]].
 
 

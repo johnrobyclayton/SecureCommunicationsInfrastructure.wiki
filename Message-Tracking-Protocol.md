@@ -10,9 +10,9 @@ A separate [[Digital Wallet]] can be created for each [[Message Processor]], [[S
 
 The [[Message Sender]] can load value to the [[Digital Wallet]]s used to pay each [[Message Processor]], [[Storage Server]] and [[Curated Information List]]s for services rendered.
 
-A [[Message Processor]], [[Storage Server]] or [[Curated Information Lists]] can extract value from a [[Digital Wallet]] that it receives to pay for services rendered if the [[Digital Wallet]] contains value.
+A [[Message Processor]], [[Storage Server]] or [[Curated Information List]] can extract value from a [[Digital Wallet]] that it receives to pay for services rendered if the [[Digital Wallet]] contains value.
 
-A [[Message Sender]] can extract value from a [[Digital Wallet]] prior to a [[Message Processor]], [[Storage Server]] or [[Curated Information Lists]] extracting the value. 
+A [[Message Sender]] can extract value from a [[Digital Wallet]] prior to a [[Message Processor]], [[Storage Server]] or [[Curated Information List]] extracting the value. 
 
 The [[Message Processor]], [[Storage Server]] or [[Curated Information List]]s that discovers that a [[Digital Wallet]] it receives does not contain value to pay for the requested service may or may not perform the service.
 

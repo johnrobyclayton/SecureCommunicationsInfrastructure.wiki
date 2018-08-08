@@ -1,1 +1,1 @@
-This is an entity engaged in [[Creating And Deploying A Message Processor OS]]es and may also be involved in [[Creating Secure Communications Client]]s. 
+This is an entity engaged in [[Creating And Deploying A Message Processor OS]]es and may also be involved in [[Creating Secure Communication Client]]s. 

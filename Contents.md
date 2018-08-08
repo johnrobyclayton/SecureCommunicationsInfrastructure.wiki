@@ -3,14 +3,14 @@
 * [[Secure Communication Facets]]
 * [[Secure Communication Threats]]
 
-# [[Secure Communications Client]]
+# [[Secure Communication Client]]
 
-* [[Secure Communications Client Creator]]
-* [[Secure Communications Client Development Kit]]
+* [[Secure Communication Client Creator]]
+* [[Secure Communication Client Development Kit]]
 
 # [[Secure Communication Infrastructure]]
 
-* [[Core Processes Of The Secure Communications Infrastructure]]
+* [[Core Processes Of The Secure Communication Infrastructure]]
 * [[Anonymizing Processes Of The Secure Communication Infrastructure]]
 * [[Behavior Optimizing Processes Of The Secure Communication Infrastructure]]
 * [[Compliance Processes Of The Secure Communication Infrastructure]]
@@ -181,7 +181,7 @@
 * [[Storage Server Download Account]]
 * [[Storage Server List File]]
 * [[Storage Server List]]
-* [[Storage Server Management And Communications Client]]
+* [[Storage Server Management And Communication Client]]
 * [[Storage Server Market Segmentation]]
 * [[Storage Server Payment Block File]]
 * [[Storage Server Payment Wallet]]
@@ -263,7 +263,7 @@
 * [[Curated Information List Information User Registration]]
 * [[Curated Information List List File]]
 * [[Curated Information List List]]
-* [[Curated Information List Management And Communications Client]]
+* [[Curated Information List Management And Communication Client]]
 * [[Curated Information List]]
 * [[Curated Information List Policies]]
 * [[Curated Information List Policy]]

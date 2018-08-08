@@ -13,6 +13,6 @@ The procedure to implement [[Payment Wallet Chaining]] is:
 
 Hence, with [[Payment Wallet Chaining]] there will likely be a steady degrading of the value in the head of the chain of [[Payment Wallet]]s as each time they are used it would be beneficial to make sure that any [[Payment Wallet]] contains a little bit more value than that required to pay for the good or Service.
 
-If a large number of little [[Payment Wallet]]s are in one's possession then they can all be accumulated into a single [[Digital Wallet]] . This can then act as a large [[Payment Wallet]] or moderately sized [[Payment Wallets]] can be created from this large [[Digital Wallet]].
+If a large number of little [[Payment Wallet]]s are in one's possession then they can all be accumulated into a single [[Digital Wallet]] . This can then act as a large [[Payment Wallet]] or moderately sized [[Payment Wallet]]s can be created from this large [[Digital Wallet]].
 
  

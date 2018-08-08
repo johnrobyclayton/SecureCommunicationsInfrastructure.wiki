@@ -80,7 +80,7 @@
 
 [[Creating And Deploying A Message Processor OS]]
 
-[[Creating Secure Communications Client]]
+[[Creating Secure Communication Client]]
 
 [[Cryptographically Sign]]
 
@@ -486,11 +486,11 @@
 
 [[Secure Communication Infrastructure Operator]]
 
-[[Secure Communications Client]]
+[[Secure Communication Client]]
 
-[[Secure Communications Client Creator]]
+[[Secure Communication Client Creator]]
 
-[[Secure Communications Client Development Kit]]
+[[Secure Communication Client Development Kit]]
 
 [[Secure Communication Threats]]
 
@@ -556,7 +556,7 @@
 
 [[Storage Server Maintainer Revenue]]
 
-[[Storage Server Management And Communications Client]]
+[[Storage Server Management And Communication Client]]
 
 [[Storage Server Market Segmentation]]
 

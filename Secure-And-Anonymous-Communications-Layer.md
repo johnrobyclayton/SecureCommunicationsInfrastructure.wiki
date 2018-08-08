@@ -39,7 +39,7 @@ The [[Secure Communication Infrastructure]] exists on top of the Network layer.
 [[Storage Server]]s can make themselves available on the [[TOR Network]].
 [[Secure Communications Client]] can then access [[Storage Server]]s over the [[TOR Network]].
 
-[[Secure Communicator]]s control the path of the [[Secure Communication]] through the [[Secure Communication Infrastructure]] by using [[Message Processor Instruction File]]s, [[Storage Server Instruction File]]s, and applying specific [[Encryption Key]]s and [[Encryption Method]]s to the messages they send. 
+[[Secure Communicator]]s control the path of the [[Secure Communication]] through the [[Secure Communication Infrastructure]] by using [[Message Processor Instruction File]]s, [[Storage Server Upload Block File]]s, and applying specific [[Encryption Key]]s and [[Encryption Method]]s to the messages they send. 
 
 The [[Secure Communication Infrastructure]] is therefore a Transport level protocol.
 

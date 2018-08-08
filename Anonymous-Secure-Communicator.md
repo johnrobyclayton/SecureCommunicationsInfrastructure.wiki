@@ -49,7 +49,7 @@ For a  [[Secure Communicator]] to invite contact from other [[Secure Communicato
 2. Place this collection in a [[Storage Server Read List]]
 3. Select an  [[Encryption Method]] and counterpart [[Decryption Method]]
 4. Generate a [[Encryption/Decryption Key Pair]].
-5. Store the [[Decryption Key]] and [[Decryption Method]] in the [[Secure Communications Client]]
+5. Store the [[Decryption Key]] and [[Decryption Method]] in the [[Secure Communication Client]]
 6. Publish the [[Encryption Key]], [[Encryption Method]] and [[Storage Server Read List]] on a [[Curated Information List]] that provides contact information of [[Secure Communicator]]s with a particular interest.
 7. An alternative is to include an interest and publish the contact details on a [[Curated Information List]] that provides contact details of [[Secure Communicator]]s that have been organized by interest.
 

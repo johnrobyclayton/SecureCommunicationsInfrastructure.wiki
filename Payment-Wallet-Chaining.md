@@ -7,7 +7,7 @@ The procedure to implement [[Payment Wallet Chaining]] is:
 3. Transfer the value from the [[Payment Wallet]] to the new [[Digital Wallet]].
 4. Use the new [[Digital Wallet]] as a [[Payment Wallet]] to pay for some good or service.
 
-[[Digital Wallet Chaining]] prevents transaction analysis from being able to identify any nexus of financial transactions that might be used to identify a source or destination of payments.
+[[Payment Wallet Chaining]] prevents transaction analysis from being able to identify any nexus of financial transactions that might be used to identify a source or destination of payments.
 
 [[Payment Wallet Chaining]] will demand an immense number of transactions to be confirmed in the blockchains of the [[Digital Currency]]s being used. The [[Digital Currency Confirmer]]s need to be paid for their efforts. Their are the occasional coins to be won while confirming blocks but most [[Digital Currencies]] have a finite number of these. The [[Digital Currency Confimer]]s will ultimately be getting most of their pay by taking the difference between the the amount being spent by the originating [[Digital Wallet]] and the amount being sent to the destination [[Digital Wallet]]. This is the transaction fee.  
 

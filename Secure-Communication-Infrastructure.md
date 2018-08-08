@@ -18,6 +18,8 @@ The [[Core Processes Of The Secure Communications Infrastructure]] describe the 
 
 The [[Economic Processes Of The Secure Communication Infrastructure]] describes how all the providers of the hardware, software, physical and operational infrastructure can maximise their profit while users can maximise the value for money is using the [[Secure Communication Infrastructure]].
 
+The [[Financial Processes Of The Secure Communication Infrastructure]] describes how all the users and providers of the [[Secure Communication Infrastructure]] can pay and be paid by each other while maintaining anonymity and fiduciary reliability. It also describes how the major components of the [[Secure Communication Infrastructure]] can contribute to the effective and reliable behavior of the [[Financial Processes Of The Secure Communication Infrastructure]].
+
 The [[Introductory Processes Of The Secure Communication Infrastructure]] describes how the various providers and users of the [[Secure Communication Infrastructure]] can start out in their various roles.
 
 The [[Anonymizing Processes Of The Secure Communication Infrastructure]] describes how the various users and providers of the [[Software Layer Of The Secure Communication Infrastructure]] maintain their anonymity while using and  the infrastructure.

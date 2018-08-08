@@ -223,7 +223,7 @@
 # [[Blockchain Processing]]
 
 * [[Storage Server As Blockchain Store]]
-* [[Message Processor As Miner]]
+* [[Message Processor As Digital Currency Block Confirmer]]
 
 
 # [[Block File]]

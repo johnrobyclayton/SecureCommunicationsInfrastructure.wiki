@@ -36,7 +36,7 @@
 
 [[Contents]]
 
-[[Core Processes Of The Secure Communications Infrastructure]]
+[[Core Processes Of The Secure Communication Infrastructure]]
 
 [[Create Data Body Block File]]
 

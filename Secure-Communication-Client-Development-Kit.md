@@ -1,0 +1,1 @@
+Any computing software platform can be a platform to create a [[Secure Communication Client]] for. The development of [[Secure Communication Client Development Kit]]s would be a matter for the platform developer or a third party that wants to create such a [[Secure Communication Client Development Kit]].

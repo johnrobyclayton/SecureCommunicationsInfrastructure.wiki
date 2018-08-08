@@ -1,4 +1,4 @@
-Creates the software used by [[Message Processor OS Creator]]s and [[Secure Communications Client Creator]]s to create [[Message Processor OS]]es and [[Secure Communications Client]]s.
+Creates the software used by [[Message Processor OS Creator]]s and [[Secure Communication Client Creator]]s to create [[Message Processor OS]]es and [[Secure Communication Client]]s.
 
 [[Message Processor Platform Manufacturer]]s would want the [[Integrated Message Processor OS And Client Development Kit]] to be able to support development on all the platforms that they produce so they would be contributors.
 

@@ -1,17 +1,17 @@
 The core processes of the [[Secure Communication Infrastructure]].
 
-The [[Secure Communications Client]] is the software used by a [[Secure Communicator]] to communicate with other [[Secure Communicator]]s. 
+The [[Secure Communication Client]] is the software used by a [[Secure Communicator]] to communicate with other [[Secure Communicator]]s. 
 
-A [[Secure Communications Client]] routs all communications through [[Storage Server]]s.
+A [[Secure Communication Client]] routs all communications through [[Storage Server]]s.
 
-All of the data that the [[Secure Communications Client]] downloads from a [[Storage Server]] is either in a [[Data Header Block File]] or a [[Data Body Block File]]
+All of the data that the [[Secure Communication Client]] downloads from a [[Storage Server]] is either in a [[Data Header Block File]] or a [[Data Body Block File]]
 
 [[Data Header Block File]]s and [[Data Body Block File]]s are alway [[Encrypt]]ed.  
 They would usually contain multiple files including a [[Manifest]] that describes the files.
 
-All of the data that a [[Secure Communications Client]] uploads to a [[Storage Server]] is in [[Storage Server Upload Block File]]s.
+All of the data that a [[Secure Communication Client]] uploads to a [[Storage Server]] is in [[Storage Server Upload Block File]]s.
 
-Storage Server Upload Block File]]s are always [[Encrypt]]ed using one of the [[Storage Server]]s [[Public Encryption Key]]s. These are [[Encrypted Storage Server Upload File]]s.
+[[Storage Server Upload Block File]]s are always [[Encrypt]]ed using one of the [[Storage Server]]s [[Public Encryption Key]]s. These are [[Encrypted Storage Server Upload File]]s.
 
 [[Storage Server]]s act as dead drops. [[Data Header Block File]]s and [[Data Body Block File]]s are sent to the [[Storage Server]] in [[Storage Server Upload Block File]]s. The Storage Server then stores and makes available for download the [[Data Header Block File]]s and [[Data Body Block File]]s.
 
@@ -19,17 +19,17 @@ Storage Server Upload Block File]]s are always [[Encrypt]]ed using one of the [[
 
 The [[Storage Server Maintainer]] would use a [[Storage Server Management And Communications Client]] to manage the [[Storage Server]].
 
-[[Storage Server Management And Communications Client]] would be used to:
+[[Storage Server Management And Communication Client]] would be used to:
  
-Process incoming [[Storage Server Upload Block File]]s from [[Encrypted File Uploader]]s that have a current [[Storage Server Upload Account]].
+* Process incoming [[Storage Server Upload Block File]]s from [[Encrypted File Uploader]]s that have a current [[Storage Server Upload Account]].
 
-Serve [[Data Header Block File]]s and [[Data Body Block File]]s to [[Encrypted File Downloader]]s who have a current [[Storage Server Download Account]]
+* Serve [[Data Header Block File]]s and [[Data Body Block File]]s to [[Encrypted File Downloader]]s who have a current [[Storage Server Download Account]]
 
-Manage [[Storage Server Upload Account]] and [[Storage Server Download Account]] Registration and renewal.
+* Manage [[Storage Server Upload Account]] and [[Storage Server Download Account]] Registration and renewal.
 
-Store and manage the [[Decryption Key]]s and [[Encryption Key]]s needed to implement [[Storage Server Product Prioritization]], [[Storage Server Market Segmentation]] and to communicate with [[Curated Information List]]es, [[Storage Server Upload Account]] and [[Storage Server Download Account]] holders.
+* Store and manage the [[Decryption Key]]s and [[Encryption Key]]s needed to implement [[Storage Server Product Prioritization]], [[Storage Server Market Segmentation]] and to communicate with [[Curated Information List]]es, [[Storage Server Upload Account]] and [[Storage Server Download Account]] holders.
 
-Manage communication with [[Curated Information List Administrator]]s to ensure that appropriate information is made available concerning [[Storage Server Policies]], [[Storage Server Product]]s and [[Storage Server Charge]]s.
+* Manage communication with [[Curated Information List Administrator]]s to ensure that appropriate information is made available concerning [[Storage Server Policies]], [[Storage Server Product]]s and [[Storage Server Charge]]s.
 
 [[Message Processor]]s act as couriers between the [[Storage Server]]s. They download [[Data Header Block File]]s and [[Data Body Block File]]s from [[Storage Server]]s, process the information inside and then upload [[Storage Server Upload Block File]]s to [[Storage Server]]s.
 

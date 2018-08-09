@@ -14,7 +14,7 @@ There are many [[Secure Communication Facets]] provided by the [[Secure Communic
 
 There are also many [[Secure Communication Threats]] resisted by the [[Secure Communication Infrastructure]].
 
-The [[Core Processes Of The Secure Communications Infrastructure]] describe the central activities of the [[Secure Communication Infrastructure]].
+The [[Core Processes Of The Secure Communication Infrastructure]] describe the central activities of the [[Secure Communication Infrastructure]].
 
 The [[Economic Processes Of The Secure Communication Infrastructure]] describes how all the providers of the hardware, software, physical and operational infrastructure can maximise their profit while users can maximise the value for money is using the [[Secure Communication Infrastructure]].
 

@@ -1,4 +1,4 @@
-[[Securing Interactions With A Storage Server]] is important to a [[Secure Communicator especially when directly uploading and directly downloading messages.
+[[Securing Interactions With A Storage Server]] is important to a [[Secure Communicator]] especially when directly uploading and directly downloading messages.
 
 A very good way to do this is to [[Access Storage Servers Using TOR]].
 

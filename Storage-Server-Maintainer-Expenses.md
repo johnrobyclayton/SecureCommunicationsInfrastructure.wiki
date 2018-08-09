@@ -4,5 +4,5 @@ A [[Storage Server Maintainer]] would need to receive applications for [[Storage
 
 Hence a [[Storage Server Maintainer]] is a [[Secure Communicator]]. 
 
-A [[Storage Server]] is a collection of storage hardware and network communications with a  [[Storage Server Management And Communications Client]]. This physical and technological infrastructure will have various maintenance costs.
+A [[Storage Server]] is a collection of storage hardware and network communications with a  [[Storage Server Management And Communication Client]]. This physical and technological infrastructure will have various maintenance costs.
 

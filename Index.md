@@ -108,7 +108,7 @@
 
 [[Curated Information List Maintainer Compliance]]
 
-[[Curated Information List Management And Communications Client]]
+[[Curated Information List Management And Communication Client]]
 
 [[Curated Information List Policies]]
 
@@ -118,7 +118,7 @@
 
 [[Curated Information List Product]]
 
-[[Curated Information Lists]]
+[[Curated Information List]]
 
 [[Data Body Block File]]
 

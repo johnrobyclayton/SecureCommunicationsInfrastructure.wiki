@@ -1,7 +1,7 @@
 To start being a [[Curated Information List Administrator]]:
 
 * [[Start Out As A New Secure Communicator]]
-* Get a  [[Curated Information List Management And Communications Client]]
+* Get a  [[Curated Information List Management And Communication Client]]
 * Identify a type of information that could be collected and distributed.
 ### Some of the following steps might need to be reordered depending on how information it going to be collected.
 * Collect the information

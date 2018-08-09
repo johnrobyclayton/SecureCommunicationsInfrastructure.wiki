@@ -24,6 +24,10 @@
 
 [[Behavior Optimizing Processes Of The Secure Communication Infrastructure]]
 
+[[Blockchain Processing]]
+
+[[Blockchain Store]]
+
 [[Block File]]
 
 [[Charges List File]]
@@ -37,6 +41,8 @@
 [[Contents]]
 
 [[Core Processes Of The Secure Communication Infrastructure]]
+
+[[Core Processes Of The Secure Communications Infrastructure]]
 
 [[Create Data Body Block File]]
 
@@ -110,6 +116,8 @@
 
 [[Curated Information List Management And Communication Client]]
 
+[[Curated Information List Management And Communications Client]]
+
 [[Curated Information List Policies]]
 
 [[Curated Information List Policy]]
@@ -117,8 +125,6 @@
 [[Curated Information List Pricing Block File]]
 
 [[Curated Information List Product]]
-
-[[Curated Information List]]
 
 [[Data Body Block File]]
 
@@ -143,6 +149,10 @@
 [[Destination Network Address]]
 
 [[Digital Currency]]
+
+[[Digital Currency Block Confimer]]
+
+[[Digital Currency Block Confirmer]]
 
 [[Digital Currency Exchange Rate File]]
 
@@ -200,17 +210,37 @@
 
 [[Ethics Of The Secure Communication Infrastructure]]
 
+[[Evaluation]]
+
+[[Evaluation Of Curated Information List]]
+
+[[Evaluation Of Curated Information List Administrator]]
+
+[[Evaluation Of Curated Information List Information Source]]
+
+[[Evaluation Of Curated Information List Information User]]
+
 [[Evaluation Of Hosted Message Processor Platform]]
 
 [[Evaluation Of Manufactured Message Processor Platform]]
+
+[[Evaluation Of Message Processor]]
 
 [[Evaluation Of Message Processor Image OS Carrier]]
 
 [[Evaluation Of Message Processor OS Carrier]]
 
+[[Evaluation Of Message Processor OS Creator]]
+
 [[Evaluation Of Message Processor OS Image Store]]
 
 [[Evaluation Of Message Processor Platform Host]]
+
+[[Evaluation Of Message Processor Platform Manufacturer]]
+
+[[Evaluation Of Storage Server]]
+
+[[Evaluation Of Storage Server Maintainer]]
 
 [[Exchange Rate Indicator]]
 
@@ -218,13 +248,19 @@
 
 [[Exchange Rates List]]
 
+[[Financial Processes Of The Secure Communication Infrastructure]]
+
 [[Fixed Currency]]
+
+[[Hardware Layer Of The Secure Communication Infrastructure]]
 
 [[Hash File]]
 
 [[Hash generation Method]]
 
 [[Hash Generation Method]]
+
+[[Home]]
 
 [[Hosted Message Processor OS Signature File]]
 
@@ -264,11 +300,15 @@
 
 [[Message Processor]]
 
+[[Message Processor As Digital Currency Block Confirmer]]
+
 [[Message Processor Charge]]
 
 [[Message Processor Communicating With Message Processor OS Carrier]]
 
 [[Message Processor Communicating With Message Processor Platform Host]]
+
+[[Message Processor Expenses]]
 
 [[Message Processor Instruction]]
 
@@ -424,7 +464,11 @@
 
 [[Message Processor Product Prioritization]]
 
+[[Message Processor Revenue]]
+
 [[Message Processors Acting As Middle Node]]
+
+[[Message Processors As Digital Currency Block Confirmer]]
 
 [[Message Receiver]]
 
@@ -435,6 +479,8 @@
 [[Origin Network Address]]
 
 [[Payment Wallet]]
+
+[[Payment Wallet Chaining]]
 
 [[Private Decryption Key]]
 
@@ -450,23 +496,47 @@
 
 [[Public Key]]
 
+[[random Data Block]]
+
 [[Random Data Block]]
 
 [[Record Data Header Block File Index]]
 
 [[Rental Information Block File]]
 
+[[Reputation]]
+
 [[Reputation List]]
+
+[[Reputation Of Curated Information List]]
+
+[[Reputation Of Curated Information List Administrator]]
+
+[[Reputation Of Curated Information List Information Source]]
+
+[[Reputation Of Curated Information List Information User]]
+
+[[Reputation Of Hosted Message Processor Platform]]
 
 [[Reputation Of Manufactured Message Processor Platform]]
 
+[[Reputation Of Message Processor]]
+
 [[Reputation Of Message Processor OS Carrier]]
+
+[[Reputation Of Message Processor OS Creator]]
 
 [[Reputation of Message Processor OS Image Store]]
 
 [[Reputation Of Message Processor OS Image Store]]
 
 [[Reputation Of Message Processor Platform Host]]
+
+[[Reputation Of Message Processor Platform Manufacturer]]
+
+[[Reputation Of Storage Server]]
+
+[[Reputation Of Storage Server Maintainer]]
 
 [[Reputation Transfer]]
 
@@ -476,9 +546,19 @@
 
 [[Scan Available Data Header Block Files]]
 
+[[Secure And Anonymous Communications Layer]]
+
+[[Secure And Anonymous Payment]]
+
 [[Secure communication]]
 
 [[Secure Communication]]
+
+[[Secure Communication Client]]
+
+[[Secure Communication Client Creator]]
+
+[[Secure Communication Client Development Kit]]
 
 [[Secure Communication Facets]]
 
@@ -486,11 +566,7 @@
 
 [[Secure Communication Infrastructure Operator]]
 
-[[Secure Communication Client]]
-
-[[Secure Communication Client Creator]]
-
-[[Secure Communication Client Development Kit]]
+[[Secure Communications Client]]
 
 [[Secure Communication Threats]]
 
@@ -520,6 +596,8 @@
 
 [[Signed Message Processor OS Block File]]
 
+[[Software Layer Of The Secure Communication Infrastructure]]
+
 [[Start Out As A Message Processor OS Creator]]
 
 [[Start Out As A New Curated Information List Administrator]]
@@ -535,6 +613,8 @@
 [[Start Out As A New Storage Server Maintainer]]
 
 [[Storage Server]]
+
+[[Storage Server As Blockchain Store]]
 
 [[Storage Server Charge]]
 
@@ -557,6 +637,8 @@
 [[Storage Server Maintainer Revenue]]
 
 [[Storage Server Management And Communication Client]]
+
+[[Storage Server Management And Communications Client]]
 
 [[Storage Server Market Segmentation]]
 
@@ -582,7 +664,11 @@
 
 [[Storage Servers Acting As Exit Node]]
 
+[[Storage Servers Acting As Exit-Node]]
+
 [[Storage Servers Acting As Guard Node]]
+
+[[Storage Servers Acting As Guard-Node]]
 
 [[Storage Server Target List]]
 

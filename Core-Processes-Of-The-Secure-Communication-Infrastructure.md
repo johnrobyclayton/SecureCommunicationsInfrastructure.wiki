@@ -17,7 +17,7 @@ All of the data that a [[Secure Communication Client]] uploads to a [[Storage Se
 
 [[Storage Server]]s are managed by [[Storage Server Maintainer]]s. 
 
-The [[Storage Server Maintainer]] would use a [[Storage Server Management And Communications Client]] to manage the [[Storage Server]].
+The [[Storage Server Maintainer]] would use a [[Storage Server Management And Communication Client]] to manage the [[Storage Server]].
 
 [[Storage Server Management And Communication Client]] would be used to:
  
@@ -65,7 +65,7 @@ The newly created [[Message Processor]] would send payment to the [[Message Proc
 
 The list of [[Storage Server]]s that a [[Message Processor]] regularly checks for messages is its [[Storage Server Read List]]. This list is distributed in a [[Storage Server Read List File]]. The list of [[Storage Server]]s that a [[Message Processor]] can upload to is its [[Storage Server Write List]]. This list is distributed in a [[Storage Server Write List File]]. These files would be included in the [[Message Processor List File]]. 
 
-[[Secure Communications Client]]s and [[Message Processor]]s as [[Encrypted File Downloader]]s [[Scan Available Data Header Block Files]] available on a [[Storage Server]].
+[[Secure Communication Client]]s and [[Message Processor]]s as [[Encrypted File Downloader]]s [[Scan Available Data Header Block Files]] available on a [[Storage Server]].
 
 [[Encrypted File Downloader]]s will download all available [[Data Header Block File]]s and Store [[Data Header Block File]]s.
 

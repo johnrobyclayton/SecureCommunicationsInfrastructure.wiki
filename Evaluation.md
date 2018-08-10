@@ -1,0 +1,1 @@
+To examine, develop and put a focus on the [[Reputation]] of all of the elements of the [[Secure Communication Infrastructure]] the most important tool is the [[Evaluation]] of all these elements by all of the stakeholders of the [[Secure Communication Infrastructure]].

@@ -320,7 +320,7 @@
 
 # [[TOR Network]]
 
-* [[Access Storage Servers Using Tor]]
+* [[Access Storage Servers Using TOR]]
 * [[Message Processors Acting As Middle Node]]
 * [[Storage Servers Acting As Exit-Node]]
 * [[Storage Servers Acting As Guard-Node]]

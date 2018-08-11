@@ -8,7 +8,7 @@ A [[Curated Information List Administrator]] will need to be able to keep track 
 * The history of information that the [[Information Source]] has provided in the past, its quality and regularity.
 * The history of payments made to an [[Information Source]].
 * The history of payments received from an [[Information Source]].
-* The methods of payment that an [[Information Source]] will accept, maybe received in the format of a [[Acceptable Digital Currency List File]].
+* The methods of payment that an [[Information Source]] will accept, maybe received in the format of a [[Accepted Digital Currency List File]].
 
 ### [[Information User]]s
 

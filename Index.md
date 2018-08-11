@@ -1,7 +1,3 @@
-[[Acceptable Digital Currency List]]
-
-[[Acceptable Digital Currency List File]]
-
 [[Accepted Digital Currency List]]
 
 [[Accepted Digital Currency List File]]

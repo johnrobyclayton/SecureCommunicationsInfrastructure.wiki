@@ -31,7 +31,7 @@ For each [[Curated Information List Product]] There will be a range of [[Curated
 
 For each [[Curated Information List Charge]] there will be a [[Fixed Currency]]
 
-For each [[Curated Information List]] there will be an [[Acceptable Digital Currency List]]
+For each [[Curated Information List]] there will be an [[Accepted Digital Currency List]]
 
 For each [[Curated Information List]] there will be a list of accepted [[Exchange Rate Indicator]]s
 

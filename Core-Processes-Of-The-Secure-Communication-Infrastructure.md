@@ -1,6 +1,6 @@
-The core processes of the [[Secure Communication Infrastructure]].
+These are the [[Core Processes Of The Secure Communication Infrastructure]].
 
-The [[Secure Communication Client]] is the software used by a [[Secure Communicator]] to communicate with other [[Secure Communicator]]s. 
+The [[Secure Communication Client]] is the software and hardware used by a [[Secure Communicator]] to communicate with other [[Secure Communicator]]s. 
 
 A [[Secure Communication Client]] routs all communications through [[Storage Server]]s.
 
@@ -39,19 +39,19 @@ The [[Storage Server Maintainer]] would use a [[Storage Server Management And Co
 
 The [[Message Processor Platform Host]]s look after the physical infrastructure of the [[Hosted Message Processor Platform]]s, providing power, ventilation, network bandwidth and connectivity. 
 
-The [[Message Processor Platform Host]] announces the availability of a [[Message Processor Platform]] on a [[Curated Information List]] by sending it a [[Hosted Message Processor Platform Declaration Block File]] that provides information on the availability of [[Hosted Message Processor Platform]]s to [[Message Processor OS Creator]]s. 
+The [[Message Processor Platform Host]] announces the availability of a [[Message Processor Platform]] on a [[Curated Information List]] by sending the [[Curated Information List]] a [[Hosted Message Processor Platform Declaration Block File]] that provides information on the availability of [[Hosted Message Processor Platform]]s to [[Message Processor OS Creator]]s. 
 
 The [[Message Processor OS Creator]]s download  [[Hosted Message Processor Platform Declaration Block File]]s and use them while [[Creating And Deploying A Message Processor OS]]es.
 
 The [[Message Processor OS Creator]] creates [[Encrypted Message Processor OS Component File]]s and uploads the to a [[Curated Information List]]. 
 
-[[Message Processor OS Carrier]]s download [[Encrypted Message Processor OS Component File]]s from [[Curated Information List]]es that act as clearing houses for [[Encrypted Message Processor OS Component File]]s. [[Message Processor OS Creator]]s provide the [[Encrypted Message Processor OS Component File]]s.
+[[Message Processor OS Carrier]]s download [[Encrypted Message Processor OS Component File]]s from [[Curated Information List]]es that act as clearing houses for [[Encrypted Message Processor OS Component File]]s. 
 
-The [[Message Processor OS Carrier]] would load [[Encrypted Message Processor OS Component File]]s into a [[Message Processor OS Image Store]] along with a [[Message Processor OS Carrier Payment Instruction File By Message Processor OS Carrier]]. 
+The [[Message Processor OS Carrier]]s would load [[Encrypted Message Processor OS Component File]]s into a [[Message Processor OS Image Store]] along with a [[Message Processor OS Carrier Payment Instruction File By Message Processor OS Carrier]]. 
 
 [[Message Processor Platform Host]]s admit trusted [[Message Processor OS Carrier]]s access to the [[Hosted Message Processor Platform]]s to install Message Processor OS]]es.
 
-The [[Message Processor OS Image Store]] Would be presented to a [[Message Processor Platform]] that does not currently hold a [[Message Processor OS]]. The message Processor would evaluate the available [[Encrypted Message Processor OS Component File]]s and load any appropriate [[Message Processor OS]] that it found. If an appropriate  [[Message Processor OS]] is loaded then the newly created [[Message Processor]] would [[Create Message Processor OS Carrier Payment Block File]] and send it to an appropriate [[Storage Server]].
+The [[Message Processor OS Image Store]] Would be presented to a [[Hosted Message Processor Platform]] that does not currently hold a [[Message Processor OS]]. The [[Hosted Message Processor Platform]] would evaluate the available [[Encrypted Message Processor OS Component File]]s and load any appropriate [[Message Processor OS]] that it found. If an appropriate  [[Message Processor OS]] is loaded then the newly created [[Message Processor]] would [[Create Message Processor OS Carrier Payment Block File]] and send it to an appropriate [[Storage Server]].
 
 The newly created [[Message Processor]] would send payment to the [[Message Processor Platform Host]] using the method specified in the [[Rental Information Block File]] that was a part of the [[Hosted Message Processor Platform Declaration Block File]].
 

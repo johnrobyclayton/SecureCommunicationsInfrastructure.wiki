@@ -215,7 +215,7 @@
 
 # [[Digital Currency]]
 
-* [[Acceptable Digital Currency List]]
+* [[Accepted Digital Currency List]]
 * [[Digital Currency Exchange Rate File]]
 * [[Digital Currency Exchange Rates List]]
 * [[Digital Currency List File]]

@@ -1,6 +1,6 @@
 These are the [[Core Processes Of The Secure Communication Infrastructure]].
 
-The [[Secure Communication Client]] is the software and hardware used by a [[Secure Communicator]] to communicate with other [[Secure Communicator]]s. 
+The [[Secure Communication Client]] is the software and hardware used by a [[Secure Communicator]] to communicate with other [[Secure Communicator]]s using the [[Secure Communication Infrastructure]]. 
 
 A [[Secure Communication Client]] routs all communications through [[Storage Server]]s.
 

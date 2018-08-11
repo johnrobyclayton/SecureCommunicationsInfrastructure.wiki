@@ -14,11 +14,11 @@ Where to send files for the [[Message Processor]] to read. This is the list of [
 
 Charges that are made by the [[Message Processor]] for each operation that it is asked to perform.
 
-[[Acceptable Digital Currency List File]]
+[[Accepted Digital Currency List File]]
 
-A file containing [[Acceptable Digital Currency List]] that can be used to pay for [[Message Processor]] operations along with their relative values.
+A file containing [[Accepted Digital Currency List]] that can be used to pay for [[Message Processor]] operations along with their relative values.
 
-Accepted [[Exchange Rate Indicators File]]
+[[Accepted Exchange Rate Indicators File]]
 
 Accepted sources of information concerning the relative values of currencies 
 

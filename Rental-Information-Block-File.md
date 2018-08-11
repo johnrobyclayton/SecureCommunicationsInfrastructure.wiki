@@ -7,7 +7,7 @@ Rental [[Charges List File]]
 
 The rental that a [[Message Processor OS]] incurs while it is loaded into a [[Hosted Message Processor Platform]]
 
-[[Acceptable Digital Currency List File]]
+[[Accepted Digital Currency List File]]
 
 The list of currencies that can be used to pay rent along with their relative values.
 

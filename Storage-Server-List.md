@@ -24,7 +24,7 @@ For each [[Storage Server Product]] There will be a range of [[Storage Server Ch
 
 For each [[Storage Server Charge]] there will be a [[Fixed Currency]]
 
-For each [[Storage Server]] there will be an [[Acceptable Digital Currency List]]
+For each [[Storage Server]] there will be an [[Accepted Digital Currency List]]
 
 For each [[Storage Server]] there will be a list of accepted [[Exchange Rate Indicator]]s
 

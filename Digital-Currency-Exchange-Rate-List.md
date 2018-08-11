@@ -2,4 +2,7 @@ This [[Curated Information List]] provides exchange rate information for multipl
 
 As exchange rates would be constantly changing this would need to be a very regularly updated list. 
 
-As payments may take some time to be finalised for certain operations within the [[Secure Communication Infrastructure]] the [[Exchange Rates List]] would need to provide a historical view of exchange rates.  
+As payments may take some time to be finalised for certain operations within the [[Secure Communication Infrastructure]] the [[Digital Currency Exchange Rate List]] would need to provide a historical view of exchange rates. 
+
+This type of [[Curated Information List]] supplies information about exchange rates. It supplies [[Digital Currency Exchange Rate List File]]s.
+

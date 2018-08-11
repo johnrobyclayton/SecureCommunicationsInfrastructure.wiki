@@ -4,8 +4,6 @@
 
 [[Accepted Exchange Rate Indicators File]]
 
-[[Accepted Exchange Rate Indicators List File]]
-
 [[Access Storage Servers Using Tor]]
 
 [[Access Storage Servers Using TOR]]

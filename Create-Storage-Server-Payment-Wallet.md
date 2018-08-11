@@ -1,4 +1,4 @@
-Identify a [[Digital Currency]] from the [[Storage Server]]'s [[Acceptable Digital Currency List]].
+Identify a [[Digital Currency]] from the [[Storage Server]]'s [[Accepted Digital Currency List]].
 
 Create a [[Digital Wallet]] in the previously identified [[Digital Currency]].
 

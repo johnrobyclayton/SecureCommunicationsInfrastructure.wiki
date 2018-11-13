@@ -1,0 +1,2 @@
+[Message Processor Host]]s do not need to only host the latest and greatest [Message Processor OS Platform]]s
+A [[Message Processor Host]] can also host older, cheaper and less powerful [[Message Processor OS Platforms]]. These can be provided at a reduced rental and may also be provided with reduced resources. This can allow new [[Message Processor OS Creator]]s the opportunity to have a higher likely hood of having a [[Message Processor OS]] loaded into a [[Hosted Message Processor Platform]]. 

@@ -8,4 +8,6 @@ The information on [[Curated Information List]]s would include all the informati
 
 The information on [[Message Processor]]s would include all the information contained in a [[Message Processor List File]] including their [[Public Encryption Key]]s and a [[Message Processor Instruction List File]] 
 
-Once a [[Secure Communicator]] has downloaded the information needed for entry into the [[Secure Communication Infrastructure]] they can start establishing themselves as [[Secure Communicator]]s
+Once a [[Secure Communicator]] has downloaded the information needed for entry into the [[Secure Communication Infrastructure]] they can start establishing themselves as [[Secure Communicator]]s.
+
+[[Secure Communicator Establishing Communication]] is a process of announcing that they are available to receive messages or sending a message to another [[Secure Communicator]]. [[Secure Communicator]]s announcing their receptiveness to messages sent to them by publishing their [[Public Encryption Key]]s or a [[Secure Communication Self Addressed Block File]]. [[Secure Communicator]]s identifying other [[Secure Communicator]]s can downloading [[Public Encryption Key]]s or [[Secure Communication Self Addressed Block File]]s. 

@@ -2,6 +2,6 @@ When any [[Secure Communication]] is sent it first goes to a [[Storage Server]] 
 
 There will be many more [[Storage Server]]s than any [[Secure Communicator]] can regularly poll for new messages.
 
-Hence each [[Secure Communicator]] will need to advertise a list of the [[Storage Server]]s that they do regularly poll that other [[Secure Communicator]]s can sebd messages to.
+Hence each [[Secure Communicator]] will need to advertise a list of the [[Storage Server]]s that they do regularly poll that other [[Secure Communicator]]s can send messages to.
 
 This is the [[Storage Server Target List]].

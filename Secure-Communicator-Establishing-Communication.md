@@ -1,5 +1,5 @@
 [[A Secure Communicator Establishing Communication]] is a process of announcing that they are available to receive messages or sending a message to another Secure Communicator. 
 
-[[Secure Communicator]]s announce their receptiveness to messages sent to them by publishing their [[Public Encryption Key]]s and [[Target Storage Server List]] or a [[Secure Communication Self Addressed Block File]] along with the fist step [[Target Storage Server List]]. [[Secure Communicator]]s initiating communication with other Secure Communicators can download [[Public Encryption Keys]] or [[Secure Communication Self Addressed Block Files]] along with the associated [[Target Storage Server List]]s.
+[[Secure Communicator]]s announce their receptiveness to messages sent to them by publishing their [[Public Encryption Key]]s and [[Storage Server Target List]] or a [[Secure Communication Self Addressed Block File]] along with the fist step [[Storage Server Target List]]. [[Secure Communicator]]s initiating communication with other Secure Communicators can download [[Public Encryption Keys]] or [[Secure Communication Self Addressed Block Files]] along with the associated [[Storage Server Target List]]s.
 
 The rest is crafting a [[Secure Communication]]. embedding it in a  [[Storage Server Upload Block File]] and sending it to an appropriate [[Storage Server]].

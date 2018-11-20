@@ -21,7 +21,7 @@ There can be any number of hops in the above scenario with the first [[Message P
 
 This can be thought of the first [[Message Processor]] being given instructions to embed a message in a series of envelopes, each being addressed to a different [[Message Processor]] so that the original message ca not be tracked.
 
-One could even embed instructions for a [[Message Processor]] in the middle of such a chain to embed the message it gets in another series of envelopes. This would prevent any individual [[Message Processor]] from comparing all of the [[Public Encryption Key]]s with known [[Public Encryption Key]]s of other [[Message ]]s.  
+One could even embed instructions for a [[Message Processor]] in the middle of such a chain to embed the message it gets in another series of envelopes. This would prevent any individual [[Message Processor]] from comparing all of the [[Public Encryption Key]]s with known [[Public Encryption Key]]s of other [[Message Processor]]s.  
  
-Encrypt the [[Storage Server Upload Block File]] with the
+
  

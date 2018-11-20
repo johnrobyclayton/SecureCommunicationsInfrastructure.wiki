@@ -20,7 +20,7 @@ For each [[Message Processor Charge]] there will be a [[Fixed Currency]]
 
 For each [[Message Processor]] there will be an [[Accepted Digital Currency List]]
 
-For each [[Message Processor]] there will be a list of accepted [[Exchange Rate Indicator]]s
+For each [[Message Processor]] there will be a list of [[Accepted Exchange Rate Indicator]]s
 
 For each [[Message Processor]] there will be a [[Storage Server Target List]]
 

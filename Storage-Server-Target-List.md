@@ -5,3 +5,5 @@ There will be many more [[Storage Server]]s than any [[Secure Communicator]] can
 Hence each [[Secure Communicator]] will need to advertise a list of the [[Storage Server]]s that they do regularly poll that other [[Secure Communicator]]s can send messages to.
 
 This is the [[Storage Server Target List]].
+
+Both [[Storage Server Read List]]s and [[Storage Server Write List]]s are examples of [[Storage Server Target List]]s.

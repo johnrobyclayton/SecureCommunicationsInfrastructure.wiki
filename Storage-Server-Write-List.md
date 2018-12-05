@@ -15,3 +15,5 @@ The global network topology and the locations of [[Message Processor]]s, [[Secur
 [[Storage Server]]s distribute their details to selected [[Message Sender]]s and [[Message Receiver]]s. [[Storage Server Upload Account]]s and [[Storage Server Download Account]]s need to be established by [[Message Sender]]s and [[Message Receiver]]s on [[Storage Server]]s.
 
 These factors make it necessary for each [[Message Processor]] and [[Secure Communicator]] to identify a list of [[Storage Server]]s that they can write to.
+
+This will be similar to a [[Storage Server Read List]]. Both [[Storage Server Read List]]s and [[Storage Server Write List]]s are examples of [[Storage Server Target List]]s.

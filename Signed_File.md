@@ -1,0 +1,1 @@
+A [[Signed_File]] is a file that has a [[Signature_File]] that has been generated for it.

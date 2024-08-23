@@ -1,1 +1,0 @@
-This file is received from a [[Message Processor List]] which is a  [[Curated Information List]]. It contains details on [[Message Processor]]s that [[Secure Communicator]]s can use for sending messages through.

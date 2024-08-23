@@ -1,1 +1,0 @@
-A [[Fixed Currency]] is selected for each charge for a service . This can be used with a list of acceptable [[Digital Currency]]s and acceptable [[Exchange Rate Indicator]]s to identify how much of an allowed alternate currency will be required to pay for the service provided.

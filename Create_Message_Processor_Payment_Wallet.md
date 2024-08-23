@@ -1,0 +1,1 @@
+To create a [[Message_Processor_Payment_Wallet]] create a [[Payment_Wallet]] to pay for each [[Message_Processor]] operation. Identify which payment is to pay for which operation.

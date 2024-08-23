@@ -1,0 +1,1 @@
+This file is received from a [[Curated_Information_List]] that provides a [[Storage_Server_List]]. It contains details on [[Storage_Server]]s that [[Secure_Communicator]]s can use for sending messages through.

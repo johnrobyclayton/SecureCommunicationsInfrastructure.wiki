@@ -1,1 +1,0 @@
-This is used to [[Decrypt]] files that have been [[Encrypt]]ed using the counterpart [[Hosted Message Processor Platform Encryption Key]] 

@@ -1,0 +1,13 @@
+For [[Secure_Communicator]]s that want to start using the [[Secure_Communication_Infrastructure]], the first thing that they will need is a [[Secure_Communication_Client]]. They will need to load information on  [[Storage_Server]]s, [[Message_Processor]]s and [[Curated_Information_List]]s into the [[Secure_Communication_Client]] before they can use it. They will also need digital currency to pay for the services that they will be using.
+
+There will be websites that contain information of [[Storage_Server]]s, [[Message_Processor]]s and [[Curated_Information_List]]s that are happy for their contact details to be made publicly available. Some of them might come preloaded with  information on [[Storage_Server]]s, [[Message_Processor]]s and [[Curated_Information_List]]es. These though may be risky to use. A closed system of these could be created and maintained to trap the unwary
+
+The information on [[Storage_Server]]s would include all the information contained in a [[Storage_Server_List_File]] including their Internet address, [[Public_Encryption_Key]]s and information on how to establish [[Storage_Server_Upload_Account]]s and [[Storage_Server_Download_Account]]s.
+
+The information on [[Curated_Information_List]]s would include all the information contained in a [[Curated_Information_List_List_File]] including their [[Public_Encryption_Key]]s and the information needed for making a [[Curated_Information_List_Information_User_Registration]].
+
+The information on [[Message_Processor]]s would include all the information contained in a [[Message_Processor_List_File]] including their [[Public_Encryption_Key]]s and a [[Message_Processor_Instruction_List_File]] 
+
+Once a [[Secure_Communicator]] has downloaded the information needed for entry into the [[Secure_Communication_Infrastructure]] they can start establishing themselves as [[Secure_Communicator]]s.
+
+[[Secure_Communicator_Establishing_Communication]] is a process of announcing that they are available to receive messages or sending a message to another [[Secure_Communicator]]. [[Secure_Communicator]]s announcing their receptiveness to messages sent to them by publishing their [[Public_Encryption_Key]]s or a [[Secure_Communication_Self_Addressed_Block_File]]. [[Secure_Communicator]]s identifying other [[Secure_Communicator]]s can downloading [[Public_Encryption_Key]]s or [[Secure_Communication_Self_Addressed_Block_File]]s. 

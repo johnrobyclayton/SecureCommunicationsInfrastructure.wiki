@@ -1,1 +1,0 @@
-Each [[Curated Information List]] may announce the availability of updated information. This may be directly to consumers of the information supplied by the [[Curated Information List]] or it may be through a [[Curated Information List]] that collect and distribute information on [[Curated Information List]] updates. 

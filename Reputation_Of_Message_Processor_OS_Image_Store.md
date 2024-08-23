@@ -1,0 +1,1 @@
+[[Message_Processor_OS_Carrier]]s and [[Message_Processor_Platform_Host]]s engage in the [[Evaluation_Of_Message_Processor_OS_Image_Store]] to determine the [[Reputation_Of_Message_Processor_OS_Image_Store]]s.

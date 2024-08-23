@@ -1,0 +1,1 @@
+Any user of information supplied by a [[Curated_Information_List]] needs to register with the [[Curated_Information_List_Administrator]] so as to establish a connection between payments received by the [[Curated_Information_List_Administrator]] and the [[Encryption_Key]] of the [[Information_User]]. 

@@ -1,0 +1,1 @@
+A [[Signature_File]] is an [[Encrypt]]ed [[Hash_File]] of a file that comes from a [[Message_Sender]]. It has been [[Encrypt]]ed using an [[Encryption_Method]] and the [[Message_Sender]]'s [[Signature_Generation_Key]].

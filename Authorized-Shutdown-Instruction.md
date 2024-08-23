@@ -1,1 +1,0 @@
-This is an instruction provided to a [[Message Processor]] that instructs it to securely delete all information it has and to shut itself down. 

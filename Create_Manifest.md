@@ -1,0 +1,2 @@
+Each [[Block_File]] will contain a number of files, each with their own purpose within the [[Block_File]].
+List the files along with their purposes in the [[Manifest]] and include the [[Manifest]] in the [[Block_File]].

@@ -1,0 +1,1 @@
+A file containing the syntax, behavior, requirements and responses of all the instructions that can be given to the [[Message_Processor]]

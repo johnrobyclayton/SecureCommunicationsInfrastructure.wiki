@@ -1,0 +1,1 @@
+When [[Decrypted_Message_Processor_OS_Component_File]]s are combined using XOR they create [[Message_Processor_OS_Candidate_Block_File]]s. These are then tested by the [[Message_Processor_Platform]] to determine if they contain an appropriate [[Message_Processor_OS_File]] that can be loaded.

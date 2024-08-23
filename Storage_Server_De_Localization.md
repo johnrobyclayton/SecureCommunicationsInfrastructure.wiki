@@ -1,0 +1,1 @@
+A [[Storage_Server]] does not need to be in a single location. A [[Storage_Server]] can be distributed over multiple locations and on multiple pieces of physical hardware. Internally it can replicate data across multiple physical sites and each of these sites can be uploaded to and downloaded from. 

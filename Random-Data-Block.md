@@ -1,1 +1,0 @@
-When using the XOR [[Encrypt]]ion Method a block of random data the same size as the block that is going to be [[Encrypt]]ed is needed. This [[Random Data Block]] is then combined with the [[Encrypt]]ed file to produce the [[Decrypt]]ed file.

@@ -1,0 +1,1 @@
+This file is received from a [[Message_Processor_List]] which is a  [[Curated_Information_List]]. It contains details on [[Message_Processor]]s that [[Secure_Communicator]]s can use for sending messages through.

@@ -1,1 +1,0 @@
-To create a [[Message Processor Payment Wallet]] create a [[Payment Wallet]] to pay for each [[Message Processor]] operation. Identify which payment is to pay for which operation.

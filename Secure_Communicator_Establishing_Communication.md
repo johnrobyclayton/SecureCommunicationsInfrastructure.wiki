@@ -1,0 +1,5 @@
+A [[Secure_Communicator_Establishing_Communication]] is a process of announcing that they are available to receive messages or sending a message to another Secure Communicator. 
+
+[[Secure_Communicator]]s announce their receptiveness to messages sent to them by publishing their [[Public_Encryption_Key]]s and [[Storage_Server_Target_List]] or a [[Secure_Communication_Self_Addressed_Block_File]] along with the fist step [[Storage_Server_Target_List]]. [[Secure_Communicator]]s initiating communication with other Secure Communicators can download [[Public_Encryption_Key]]s or [[Secure_Communication_Self_Addressed_Block_Files]] along with the associated [[Storage_Server_Target_List]]s.
+
+The rest is crafting a [[Secure_Communication]]. embedding it in a  [[Storage_Server_Upload_Block_File]] and sending it to an appropriate [[Storage_Server]].

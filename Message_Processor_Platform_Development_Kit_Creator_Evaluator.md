@@ -1,0 +1,3 @@
+[[Integrated_Message_Processor_OS_And_Client_Development_Kit_Creator]]s have to investigate each and every [[Message_Processor_Platform]] and their [[Message_Processor_OS_Development_Kit]].
+
+The results of these investigation will make for very useful contributions from [[Integrated_Message_Processor_OS_And_Client_Development_Kit_Creator]]s acting as [[Message_Processor_Platform_Technical_Evaluator]]s.

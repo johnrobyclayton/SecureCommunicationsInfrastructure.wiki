@@ -1,1 +1,0 @@
-A [[Storage Server]] can provide different [[Public Encryption Key]]s for different [[Storage Server Product]]s as this allows for rapid prioritizing of incoming data. It can attempt decryption using the [[Private Decryption Key]] of high priority [[Storage Server Product]]s more regularly than the [[Private Decryption Key]] of lower priority [[Storage Server Product]]s.

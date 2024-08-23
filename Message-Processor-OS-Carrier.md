@@ -1,1 +1,0 @@
-Finds [[Encrypted Message Processor OS Component File]]s and takes them to vacant [[Message Processor Platform]]s in the hope that the [[Encrypted Message Processor OS Component File]]s will be accepted by the vacant [[Message Processor Platform]] with the result that the Message Processor OS Carrier will be paid.

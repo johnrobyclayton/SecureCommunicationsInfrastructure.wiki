@@ -1,0 +1,1 @@
+[[Secure_Communicator]]s can provide information to [[Curated_Information_List]]es as [[Information_Source]] that have a [[Curated_Information_List_Information_Source_Registration]] and can be paid for the information. The [[Curated_Information_List]] would pay the [[Secure_Communicator]] with a [[Payment_Wallet]].

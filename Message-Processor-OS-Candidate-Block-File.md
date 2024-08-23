@@ -1,1 +1,0 @@
-When [[Decrypted Message Processor OS Component File]]s are combined using XOR they create [[Message Processor OS Candidate Block File]]s. These are then tested by the [[Message Processor Platform]] to determine if they contain an appropriate [[Message Processor OS File]] that can be loaded.

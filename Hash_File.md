@@ -1,0 +1,1 @@
+A [[Hash_File]] is the result of a [[Hash_Generation_Method]] being applied to a file.

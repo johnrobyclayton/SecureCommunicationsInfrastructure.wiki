@@ -1,0 +1,1 @@
+A [[Curated_Information_List]] that provides information on available [[Curated_Information_List]]es is a [[Curated_Information_List_List]]. It provides this information in a [[Curated_Information_List_List_File]].

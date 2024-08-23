@@ -1,0 +1,1 @@
+Any [[Secure_Communicator]] that is the destination of a message.

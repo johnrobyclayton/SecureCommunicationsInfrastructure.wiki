@@ -1,1 +1,0 @@
-The list of [[Digital Currency]]s that can be used to pay for services.

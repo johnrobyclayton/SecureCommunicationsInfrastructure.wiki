@@ -1,0 +1,1 @@
+This file contains the list of [[Storage_Server]]s that a [[Secure_Communicator]], [[Message_Processor]] or [[Curated_Information_List]] will be able to upload files to.

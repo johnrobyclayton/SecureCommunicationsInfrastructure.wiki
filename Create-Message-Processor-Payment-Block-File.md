@@ -1,1 +1,0 @@
-To create a [[Message Processor Payment Block File]] Assemble a [[Message Processor Instruction File]], a [[Message Processor Payment Wallet]] and a [[Manifest]].

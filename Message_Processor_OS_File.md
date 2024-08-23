@@ -1,0 +1,1 @@
+This file is loaded into a [[Message_Processor_Platform]]. The combination is a [[Message_Processor]].

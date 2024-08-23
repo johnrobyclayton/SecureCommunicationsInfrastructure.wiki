@@ -1,3 +1,0 @@
-A running [[Message Processor]]'s expenses and revenue are in reality [[Message Processor OS Creator Expenses]] and [[Message Processor OS Creator Revenue]]. 
-
-If a [[Message Processor OS]] has been created to manage itself including the rent to be paid to the [[Message Processor Platform Host]] and to create its own [[Payment Wallet]]s and to process its own received [[Payment Wallet]]s then [[Message Processor Expenses]] and [[Message Processor Revenue]] are valid ideas' 

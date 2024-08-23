@@ -1,4 +1,4 @@
-**Welcome to the [Secure Communication Infrastructure](<Secure-Communication-Infrastructure.md>) wiki!**
+**Welcome to the [[Secure_Communication_Infrastructure]] wiki!**
 
 
 We live in a world of Planes, Trains and Automobiles.

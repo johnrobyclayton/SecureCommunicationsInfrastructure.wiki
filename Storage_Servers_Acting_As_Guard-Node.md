@@ -1,0 +1,5 @@
+[[Storage_Server]]s can act as [[TOR_Network]] guard nodes.
+
+A guard node, or entry node, is the first relay that a client connects to when entering the Tor network. The node sees the real IP address of the computer connecting to the network. This is because the client needs to reveal its IP address to the entry node in order to establish the initial connection.
+
+When communicating with a specific [[Storage_Server]], going through a diferent [[Storage_Server_Acting_As_Guard_Node]] and from there going through a number of [[Message_Processors_Acting_As_Guard_Node]]s before finally exiting a [[Storage_Server_As_Exit_Node]] makes it a lot more difficult to determine which [[Storage_Server]] you are communicating with. This provides a very good extra layer of anonymity and security for communications.

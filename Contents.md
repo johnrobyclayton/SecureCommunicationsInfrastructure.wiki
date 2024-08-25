@@ -23,7 +23,6 @@
 * [[Ethics_Of_The_Secure_Communication_Infrastructure]]
 * [[Secure_Communication_Infrastructure_Operator]]
 
-
 ## [[Secure_Communicator]]s
 
 * [[Start_Out_As_A_New_Secure_Communicator]]
@@ -31,7 +30,7 @@
 * [[Secure_Communicator_Expenses]]
 * [[Secure_Communicator_Revenue]]
 
-# [[Message_Processor]]s
+## [[Message_Processor]]s
 
 * [[Create_Message_Processor_Instruction_File]]
 * [[Create_Message_Processor_Payment_Block_File]]
@@ -57,7 +56,7 @@
 * [[Virtual_Message_Processor]]
 * [[Message_Processor_Revenue]]
 
-# [[Message_Processor_OS_Creator]]
+## [[Message_Processor_OS_Creator]]
 
 * [[Start_Out_As_A_Message_Processor_OS_Creator]]
 * [[Message_Processor_OS_Creator_Communicating_With_Message_Processor_OS_Carrier]]
@@ -68,7 +67,7 @@
 * [[Message_Processor_Platform_Host_Communicating_With_Message_Processor_OS_Creator]]
 * [[Message_Processor_Platform_OS_Creator_Evaluator]]
 
-# [[Message_Processor_OS_Carrier]]
+## [[Message_Processor_OS_Carrier]]
 
 * [[Start_Out_As_A_New_Message_Processor_OS_Carrier]]
 * [[Create_Message_Processor_OS_Carrier_Payment_Block_File]]
@@ -84,7 +83,7 @@
 * [[Message_Processor_OS_Creator_Communicating_With_Message_Processor_OS_Carrier]]
 * [[Message_Processor_Platform_OS_Carrier_Evaluator]]
 
-# [[Message_Processor_Platform_Host]]
+## [[Message_Processor_Platform_Host]]
 
 * [[Start_Out_As_A_New_Message_Processor_Platform_Host]]
 * [[Evaluation_Of_Message_Processor_Platform_Host]]
@@ -95,14 +94,14 @@
 * [[Message_Processor_Platform_Host_Revenue]]
 * [[Reputation_Of_Message_Processor_Platform_Host]]
 
-# [[Message_Processor_Platform_Manufacturer]]
+## [[Message_Processor_Platform_Manufacturer]]
 
 * [[Start_Out_As_A_New_Message_Processor_Platform_Manufacturer]]
 * [[Evaluation_Of_Manufactured_Message_Processor_Platform]]
 * [[Message_Processor_Platform_Manufacturer_Expenses]]
 * [[Message_Processor_Platform_Manufacturer_Revenue]]
 
-# [[Message_Processor_OS]]
+## [[Message_Processor_OS]]
 
 * [[Creating_And_Deploying_A_Message_Processor_OS]]
 * [[Decrypted_Message_Processor_OS_Component_File]]
@@ -116,7 +115,7 @@
 * [[Message_Processor_OS_Update_Block_File]]
 * [[Signed_Message_Processor_OS_Block_File]]
 
-# [[Hosted_Message_Processor_Platform]]
+## [[Hosted_Message_Processor_Platform]]
 
 * [[Evaluation_Of_Hosted_Message_Processor_Platform]]
 * [[Hosted_Message_Processor_Platform_Declaration_Block_File]]
@@ -128,7 +127,7 @@
 * [[Signed_Message_Processor_OS_Block_File]]
 * [[Hosted_Message_Processor_OS_Signature_File]]
 
-# [[Message_Processor_Platform]]
+## [[Message_Processor_Platform]]
 
 * [[Message_Processor_Platform_Competitor_Evaluator]]
 * [[Message_Processor_Platform_Component_Investigate_Ability]]
@@ -158,19 +157,16 @@
 * [[Message_Processor_Platform_Test_Ability]]
 * [[Reputation_Of_Manufactured_Message_Processor_Platform]]
 
-
-# [[Message_Processor_OS_Image_Store]]
+## [[Message_Processor_OS_Image_Store]]
 
 * [[Evaluation_Of_Message_Processor_OS_Image_Store]]
 * [[Reputation_Of_Message_Processor_OS_Image_Store]]
 
-# [[Integrated_Message_Processor_OS_And_Client_Development_Kit]]
+## [[Integrated_Message_Processor_OS_And_Client_Development_Kit]]
 
 * [[Integrated_Message_Processor_OS_And_Client_Development_Kit_Creator]]
 
-
-
-# [[Storage_Server]]s
+## [[Storage_Server]]s
 
 * [[Create_Encrypted_Storage_Server_Payment_Block_File]]
 * [[Create_Storage_Server_Payment_Wallet]]
@@ -199,13 +195,13 @@
 * [[Storage_Server_Write_List_File]]
 * [[Storage_Server_Write_List]]
 
-# [[Storage_Server_Maintainer]]
+## [[Storage_Server_Maintainer]]
 
 * [[Start_Out_As_A_New_Storage_Server_Maintainer]]
 * [[Storage_Server_Maintainer_Expenses]]
 * [[Storage_Server_Maintainer_Revenue]]
 
-# [[Payment_Wallet]]s
+## [[Payment_Wallet]]s
 
 * [[Create_Message_Processor_Payment_Wallet]]
 * [[Create_Storage_Server_Payment_Wallet]]
@@ -215,20 +211,19 @@
 * [[Payment_Wallet]]
 * [[Storage_Server_Payment_Wallet]]
 
-# [[Digital_Currency]]
+## [[Digital_Currency]]
 
 * [[Accepted_Digital_Currency_List]]
 * [[Digital_Currency_Exchange_Rate_List_File]]
 * [[Digital_Currency_Exchange_Rate_List]]
 * [[Digital_Currency_List_File]]
 
-# [[Blockchain_Processing]]
+## [[Blockchain_Processing]]
 
 * [[Storage_Server_As_Blockchain_Store]]
 * [[Message_Processor_As_Digital_Currency_Block_Confirmer]]
 
-
-# [[Block_File]]
+## [[Block_File]]
 
 * [[Attempt_Decryption_Of_Data_Body_Block_File]]
 * [[Attempt_Decryption_Of_Data_Header_Block_File]]
@@ -257,7 +252,7 @@
 * [[Storage_Server_Pricing_Block_File]]
 * [[Storage_Server_Upload_Block_File]]
 
-# [[Curated_Information_List]]
+## [[Curated_Information_List]]
 
 * [[Consuming_Information_From_The_Curated_Information_List]]
 * [[Curated_Information_List_Charge]]
@@ -273,13 +268,13 @@
 * [[Curated_Information_List_Product]]
 * [[Supplying_Information_To_The_Curated_Information_List]]
 
-# [[Curated_Information_List_Administrator]]
+## [[Curated_Information_List_Administrator]]
 
 * [[Curated_Information_List_Administrator_Expenses]]
 * [[Curated_Information_List_Administrator_Revenue]]
 * [[Start_Out_As_A_New_Curated_Information_List_Administrator]]
 
-# [[Cryptographic_Signature]]
+## [[Cryptographic_Signature]]
 
 * [[Create_Signature_Generation_Key_File]]
 * [[Create_Signature_Generation_Key_Signature_Verification_Key_Pair]]
@@ -294,7 +289,7 @@
 * [[Signature_Verification_Key]]
 * [[Signature_Verification_Method]]
 
-# [[Encrypt]], [[Decrypt]]
+## [[Encrypt]], [[Decrypt]]
 
 * [[Attempt_Decryption_Of_Data_Body_Block_File]]
 * [[Attempt_Decryption_Of_Data_Header_Block_File]]
@@ -320,14 +315,14 @@
 * [[Encrypted_Storage_Server_Payment_Block_File]]
 * [[Encrypted_Storage_Server_Upload_File]]
 
-# [[TOR_Network]]
+## [[TOR_Network]]
 
 * [[Access_Storage_Servers_Using_TOR]]
 * [[Message_Processors_Acting_As_Middle_Node]]
 * [[Storage_Servers_Acting_As_Exit-Node]]
 * [[Storage_Servers_Acting_As_Guard-Node]]
 
-# [[Reputation]]
+## [[Reputation]]
 
 * [[Reputation_List]]
 * [[Reputation_Transfer]]
@@ -346,7 +341,7 @@
 * [[Reputation_Of_Curated_Information_List_Information_User]]
 * [[Reputation_Of_Hosted_Message_Processor_Platform]]
 
-# [[Evaluation]]
+## [[Evaluation]]
 
 * [[Evaluation_Of_Message_Processor]]
 * [[Evaluation_Of_Message_Processor_OS_Creator]]
@@ -364,13 +359,10 @@
 * [[Evaluation_Of_Hosted_Message_Processor_Platform]]
 [Evaluation_Of_Message_Processor_OS_Carrier]
 
-# [[Message_Processor_Platform_Technical_Evaluator]]
-
+## [[Message_Processor_Platform_Technical_Evaluator]]
 
 * [[Message_Processor_Platform_Competitor_Evaluator]]
 * [[Message_Processor_Platform_Development_Kit_Creator_Evaluator]]
 * [[Message_Processor_Platform_Host_Evaluator]]
 * [[Message_Processor_Platform_OS_Carrier_Evaluator]]
 * [[Message_Processor_Platform_OS_Creator_Evaluator]]
-
-

@@ -1,14 +1,16 @@
-# [[Secure_Communication]]s
+# Contents
+
+## [[Secure_Communication]]s
 
 * [[Secure_Communication_Facets]]
 * [[Secure_Communication_Threats]]
 
-# [[Secure_Communication_Client]]
+## [[Secure_Communication_Client]]
 
 * [[Secure_Communication_Client_Creator]]
 * [[Secure_Communication_Client_Development_Kit]]
 
-# [[Secure_Communication_Infrastructure]]
+## [[Secure_Communication_Infrastructure]]
 
 * [[Core_Processes_Of_The_Secure_Communication_Infrastructure]]
 * [[Anonymizing_Processes_Of_The_Secure_Communication_Infrastructure]]
@@ -22,7 +24,7 @@
 * [[Secure_Communication_Infrastructure_Operator]]
 
 
-# [[Secure_Communicator]]s
+## [[Secure_Communicator]]s
 
 * [[Start_Out_As_A_New_Secure_Communicator]]
 * [[Anonymous_Secure_Communicator]]
@@ -360,9 +362,10 @@
 * [[Evaluation_Of_Curated_Information_List_Information_Source]]
 * [[Evaluation_Of_Curated_Information_List_Information_User]]
 * [[Evaluation_Of_Hosted_Message_Processor_Platform]]
-
+[Evaluation_Of_Message_Processor_OS_Carrier]
 
 # [[Message_Processor_Platform_Technical_Evaluator]]
+
 
 * [[Message_Processor_Platform_Competitor_Evaluator]]
 * [[Message_Processor_Platform_Development_Kit_Creator_Evaluator]]

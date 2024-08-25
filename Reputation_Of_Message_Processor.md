@@ -1,0 +1,1 @@
+A [[Message_Processor]] can only be identified by its [[Public_Encryption_Key]]. It can only gain [[Reputation]] by successfully processing messages or by [[Reputation_Transfer]]. The better the [[Reputation]], the more that it can charge for services.

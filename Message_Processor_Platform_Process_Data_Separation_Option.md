@@ -8,7 +8,7 @@ So a [[Message_Processor_OS]] needs to be very stable and must be able to recove
 
 Using a hyper-visor architecture that runs virtual machines which can be restarted is a good answer to this requirement.
 
-A [[Message_processor_Platform]] that provides a dedicated processor and dedicated physical memory for the hyper-visor to run on while virtual machines run on separate physical processors using their own dedicated memory would be very robust. having a second dedicated processor and dedicated physical memory for a backup hyper-visor would be even better.
+A [[Message_Processor_Platform]] that provides a dedicated processor and dedicated physical memory for the hyper-visor to run on while virtual machines run on separate physical processors using their own dedicated memory would be very robust. having a second dedicated processor and dedicated physical memory for a backup hyper-visor would be even better.
 
 This would not be the only solution.
 

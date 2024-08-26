@@ -1,7 +1,9 @@
 # Information_Security_Processes_Of_The_Secure_Communication_Infrastructure
 
 Maintaining the security of information has many facets.
-[Preventing information loss](Preventing information loss)
+
+[Preventing information loss](https://github.com/johnrobyclayton/SecureCommunicationsInfrastructure/wiki/Information_Security_Processes_Of_The_Secure_Communication_Infrastructure#preventing-information-loss)
+
 * Preventing information loss
 * Preventing unwanted information modification
 * Securely deleting information

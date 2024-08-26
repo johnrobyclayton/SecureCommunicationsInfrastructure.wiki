@@ -1,3 +1,5 @@
+# Compliance_Processes_Of_The_Secure_Communication_Infrastructure
+
 One of the biggest threats to any [[Secure_Communication_Infrastructure]] is government and law enforcement being able to compel and require that individuals provide access to communications that reduces its security and anonymity.
 
 An effective [[Secure_Communication_Infrastructure]] must allow any individual or company freedom to comply with any lawful request without the the security and anonymity of the [[Secure_Communication_Infrastructure]] being threatened.

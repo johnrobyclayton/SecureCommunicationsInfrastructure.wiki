@@ -1,3 +1,5 @@
+# Index
+
 [[Accepted_Digital_Currency_List]]
 
 [[Accepted_Digital_Currency_List_File]]

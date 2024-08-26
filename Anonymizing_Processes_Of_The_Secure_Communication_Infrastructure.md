@@ -1,3 +1,4 @@
+# Anonymizing_Processes_Of_The_Secure_Communication_Infrastructure
 One of the most important objectives that the [[Secure_Communication_Infrastructure]] meets is providing the facilities for anonymous communications.
 
 A [[Secure_Communicator]] has a number of options for being an  [[Anonymous_Secure_Communicator]] when communicating with other [[Secure_Communicator]]s. These are the strategies that all other communications are based on.

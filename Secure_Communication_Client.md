@@ -1,4 +1,4 @@
-# Editing Secure_Communication_Client
+# Secure_Communication_Client
 A [[Secure_Communicator]] needs a tool to utilize the [[Secure_Communication_Infrastructure]]. This tool is the [[Secure_Communication_Client]].
 
 A [[Secure_Communication_Client]] would have to be able to do a number of things.

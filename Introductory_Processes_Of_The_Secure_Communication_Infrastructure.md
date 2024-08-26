@@ -1,3 +1,5 @@
+# Introductory_Processes_Of_The_Secure_Communication_Infrastructure
+
 Most users and providers of the goods and services needed by the [[Secure_Communication_Infrastructure]] would need to first [[Start_Out_As_A_New_Secure_Communicator]]. 
 
 The simplest and most populous type of of provider of the [[Secure_Communication_Infrastructure]] is the [[Curated_Information_List_Administrator]]. It is fairly simple to [[Start_Out_As_A_New_Curated_Information_List_Administrator]].

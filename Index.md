@@ -166,8 +166,6 @@
 
 [[Disposal_Code]]
 
-[[Disposal_Codes]]
-
 [[Disposal_Instruction_File]]
 
 [[Disposal_Request]]
@@ -431,8 +429,6 @@
 [[Message_Processor_Platform_Power_Usage_Profile]]
 
 [[Message_Processor_Platform_Process_Data_Separation_Option]]
-
-[[Message_Processor_Platform_Process-Data_Separation_Option]]
 
 [[Message_Processor_Platform_Processing_Capacity]]
 

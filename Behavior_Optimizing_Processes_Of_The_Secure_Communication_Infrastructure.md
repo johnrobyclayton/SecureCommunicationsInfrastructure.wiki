@@ -1,3 +1,5 @@
+# Behavior_Optimizing_Processes_Of_The_Secure_Communication_Infrastructure
+
 The [[Secure_Communication_Infrastructure]] provides anonymity for [[Secure_Communicator]]s, [[Curated_Information_List_Administrator]]s and [[Message_Processor_OS_Creator]]s.
 
 [[Message_Processor_Platform_Host]]s can be anonymous to the [[Message_Processor_OS_Creator]]s whose [[Message_Processor_OS]]es are installed on their [[Hosted_Message_Processor_Platform]]s.

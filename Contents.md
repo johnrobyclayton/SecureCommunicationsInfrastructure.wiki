@@ -357,7 +357,6 @@
 * [[Evaluation_Of_Curated_Information_List_Information_Source]]
 * [[Evaluation_Of_Curated_Information_List_Information_User]]
 * [[Evaluation_Of_Hosted_Message_Processor_Platform]]
-[Evaluation_Of_Message_Processor_OS_Carrier]
 
 ## [[Message_Processor_Platform_Technical_Evaluator]]
 

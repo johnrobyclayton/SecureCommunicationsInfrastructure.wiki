@@ -1,3 +1,5 @@
+# Ethics_Of_The_Secure_Communication_Infrastructure
+
 There are a variety of ethical issues surrounding the provision and use of the [[Secure_Communication_Infrastructure]].
 
 To investigate this an analogy will be used.

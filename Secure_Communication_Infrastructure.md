@@ -1,3 +1,5 @@
+# Secure_Communication_Infrastructure
+
 Welcome to the Secure Communications Infrastructure wiki!
 
 This wiki describes an infrastructure that: 
@@ -6,7 +8,6 @@ This wiki describes an infrastructure that:
 * Provides [[Secure_And_Anonymous_Payment]] methods for paying the providers of the [[Software_Layer_Of_The_Secure_Communication_Infrastructure]].
 * Provides secure payment to providers of the [[Hardware_Layer_Of_The_Secure_Communication_Infrastructure]].
 * Implements a robust economic model that allows all users and providers of the infrastructure to maximize the value they can extract from the performance of the [[Secure_Communication_Infrastructure]].
-
 
 There are a variety of secure communication methods in use today. They provide a variety of services and are of varying quality, usability and robustness.
 

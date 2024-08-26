@@ -12,6 +12,6 @@ A [[Message_processor_Platform]] that provides a dedicated processor and dedicat
 
 This would not be the only solution.
 
-Another type of [[Message Processor Platform]] might be a cluster of system on chip devices like arduinos. One could handle downloading and decrypting, another encrypting and uploading, one could handle monitoring itself for tampering, another could be a central controller and a rack of them could be used for processing messages in parallel.
+Another type of [[Message_Processor_Platform]] might be a cluster of system on chip devices like arduinos. One could handle downloading and decrypting, another encrypting and uploading, one could handle monitoring itself for tampering, another could be a central controller and a rack of them could be used for processing messages in parallel.
 
 There will be a wide variety of [[Message_Processor_Platform]]s all providing different facilities and using different technologies.

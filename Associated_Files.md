@@ -1,4 +1,6 @@
-When files are stored on a storage server they are in groups.
+# Associated_Files
+
+When files are stored on a storage server they are in groups. These files are [[Associated_Files]] of each other.
 
 These groups are made up of at least one [[Data_Header_Block_File]] and zero or more [[Data_Body_Block_File]]s
 

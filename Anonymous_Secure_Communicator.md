@@ -1,3 +1,7 @@
+# Anonymous_Secure_Communicator
+
+A [[Anonymous_Secure_Communicator]] utilises the [[Anonymizing_Processes_Of_The_Secure_Communication_Infrastructure]] to communicate annonymously.
+
 Here are some strategies a [[Secure_Communicator]] can use to ensure that they stay anonymous.
 
 For a [[Secure_Communicator]] to receive a message:
@@ -11,7 +15,6 @@ For a [[Secure_Communicator]] to receive a message:
 7. The [[Secure_Communicator]] would then download any [[Data_Body_Block_File]]s that are associated with any [[Data_Header_Block_File]] they were able to [[Decrypt]].
 
 The [[Secure_Communicator]] can download a random selection of [[Data_Body_Block_File]]s to obfuscate which files are intended for them and which are not or even if any files were for them.
-
 
 For a [[Secure_Communicator]] to send a message:
 
@@ -34,9 +37,12 @@ The information that a [[Storage_Server]] can log concerning the origin of an [[
 * [[Storage_Server_Point_of_Presence]]
 * [[Storage_Server_Upload_Account]]
 * [[Payment_Wallet]] used to pay for the storage and serving of the message.
-* [[Decryption_Key]] and [[Decryption_Method]] that successfully [[Decrypt]]ed the [[Encrypted_Storage_Server_Upload_File]]. This tells the [[Storage_Server_Maintainer]] the [[Encryption_Key]] and [[Encryption_Method]] that was used to [[Encrypt]] the [[Encrypted_Storage_Server_Upload_File]]. This can tell the [[Storage_Server_Maintainer]] which [[Storage_Server_Product]] is being used and which segment of the [[Storage_Server_Market_Segmentation]] is using it. 
+* [[Decryption_Key]] and [[Decryption_Method]] that successfully [[Decrypt]]ed the [[Encrypted_Storage_Server_Upload_File]]. 
+
+This tells the [[Storage_Server_Maintainer]] the [[Encryption_Key]] and [[Encryption_Method]] that was used to [[Encrypt]] the [[Encrypted_Storage_Server_Upload_File]]. This can tell the [[Storage_Server_Maintainer]] which [[Storage_Server_Product]] is being used and which segment of the [[Storage_Server_Market_Segmentation]] is using it. 
 
 The information that a [[Storage_Server]] can log concerning the destination of an [[Encrypted_Storage_Server_Upload_File]] includes, for each download of a [[Data_Header_Block_File]] or [[Data_Body_Block_File]]:
+
 * [[Destination_Network_Address]]
 * [[Storage_Server_Point_Of_Presence]]
 * [[Storage_Server_Download_Account]]

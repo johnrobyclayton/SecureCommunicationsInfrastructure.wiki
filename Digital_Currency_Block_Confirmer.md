@@ -11,6 +11,6 @@ They can also download the latest blockchain information and unconfirmed transac
 
 Once the  [[Digital_Currency_Block_Confirmer]] has downloaded the information they can attempt to confirm a new block.
 
-[[Message_Processor_As_Digital_Currency_Block_Confirmer]]s can perform [[Blockchain_Processing]]. 
+[[Message_Processor_As_Digital_Currency_Block_Confirmer]]s or [[Secure_Communicator]]s can perform [[Blockchain_Processing]]. 
 
 

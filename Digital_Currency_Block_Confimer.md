@@ -1,1 +1,0 @@
-Digital_Currency_Block_Confimer
